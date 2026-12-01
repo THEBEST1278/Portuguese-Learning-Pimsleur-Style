@@ -1,0 +1,622 @@
+:root {
+  /* The green and yellow of the Brazilian flag, with its deep blue for listening. */
+  --bg: #f5f8f4;
+  --surface: #ffffff;
+  --surface-2: #e8f1e9;
+  --text: #13261b;
+  --muted: #55685b;
+  --border: #d6e3d8;
+  --accent: #0b7a3b;
+  --accent-text: #ffffff;
+  --accent-soft: #e1f2e6;
+  --listen: #1d4f9c;
+  --speak: #8a6a00;
+  --grade: #6a5a9e;
+  --ok: #2e7d4f;
+  --warn-bg: #fff3d6;
+  --warn-text: #6b4a00;
+  --stone: #c9a400;
+  --radius: 14px;
+  --tabbar-h: 64px;
+  /* The language's own text (kept under the engine's old name): the usual sans-serif. */
+  --hebrew-font: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0c1610;
+    --surface: #13221a;
+    --surface-2: #1a2d22;
+    --text: #e6f1e9;
+    --muted: #98ad9f;
+    --border: #284033;
+    --accent: #5fd08a;
+    --accent-text: #08140d;
+    --accent-soft: #173826;
+    --listen: #84aef0;
+    --speak: #f2cf3b;
+    --grade: #a998e0;
+    --ok: #6cc893;
+    --warn-bg: #3a2f14;
+    --warn-text: #f3d68a;
+    --stone: #f2cf3b;
+  }
+}
+
+/* hidden always hides, whatever display a component sets (tabs switched off in index.html, empty levels). */
+[hidden] { display: none !important; }
+
+/* Portuguese text inside the English page. */
+[lang="pt"] { font-family: var(--hebrew-font); }
+.brand-he { font-size: 1.6rem; color: var(--stone); margin: 0 0 4px; }
+fieldset.partner { border: 0; padding: 0; margin: 12px 0; display: grid; gap: 6px; }
+fieldset.partner legend { padding: 0; margin-bottom: 4px; }
+.volunteer { border-color: var(--accent); background: var(--accent-soft); }
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+main {
+  max-width: 560px;
+  margin: 0 auto;
+  padding: 20px 16px calc(var(--tabbar-h) + 28px + env(safe-area-inset-bottom));
+}
+h1 { font-size: 1.6rem; line-height: 1.2; margin: 4px 0 16px; letter-spacing: -0.01em; }
+h2 { font-size: 1.1rem; margin: 0 0 8px; }
+p { margin: 8px 0; }
+a { color: var(--accent); }
+code { font-size: 0.9em; background: var(--surface-2); padding: 1px 5px; border-radius: 5px; }
+.muted { color: var(--muted); }
+.small { font-size: 0.875rem; }
+.center { text-align: center; }
+.view[hidden] { display: none; }
+
+/* ---------- building blocks ---------- */
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 16px;
+  margin: 12px 0;
+}
+.card-title { font-size: 1rem; font-weight: 600; margin: 0 0 8px; }
+summary { cursor: pointer; font-weight: 600; }
+details[open] > summary { margin-bottom: 8px; }
+details.small summary { font-weight: 500; color: var(--accent); }
+
+button {
+  font: inherit;
+  min-height: 44px;
+  padding: 10px 16px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  cursor: pointer;
+  touch-action: manipulation;
+}
+button:hover { border-color: var(--muted); }
+button:active { transform: scale(0.98); }
+button.primary { background: var(--accent); color: var(--accent-text); border-color: var(--accent); font-weight: 600; }
+button.ghost { background: transparent; }
+button.danger { color: var(--accent); }
+button.big { flex: 1; padding: 16px; font-weight: 600; }
+button.link {
+  min-height: 0; padding: 4px 2px; border: none; background: none;
+  color: var(--accent); text-decoration: underline; text-underline-offset: 3px;
+}
+button.link:active { transform: none; }
+:focus-visible { outline: 3px solid var(--listen); outline-offset: 2px; }
+.row { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 12px; }
+.row.tight { margin-top: 8px; gap: 16px; }
+kbd { font: 0.75em ui-monospace, monospace; border: 1px solid var(--border); border-radius: 4px; padding: 0 4px; }
+
+.field { display: block; margin: 14px 0; }
+.field output { color: var(--muted); float: right; }
+.field select, .field input[type=range] { display: block; width: 100%; margin-top: 6px; }
+input[type=text], input[type=search], input[type=password], select {
+  font: inherit; color: var(--text); background: var(--bg);
+  border: 1px solid var(--border); border-radius: 12px; padding: 10px 12px; min-height: 44px;
+}
+.field input[type=text] { display: block; width: 100%; margin-top: 6px; }
+.row input[type=password] { flex: 1; min-width: 0; }
+.check { display: flex; gap: 10px; align-items: center; margin: 12px 0; }
+.check input { width: 18px; height: 18px; accent-color: var(--accent); }
+.warn { background: var(--warn-bg); color: var(--warn-text); padding: 10px 12px; border-radius: 10px; }
+
+/* ---------- setup ---------- */
+.brand { text-align: center; margin: 24px 0 8px; }
+.brand h1 { margin-bottom: 4px; }
+.stack-buttons { display: grid; gap: 8px; }
+.divider-label { color: var(--muted); font-size: 0.875rem; text-align: center; margin: 16px 0 0; }
+
+/* ---------- today ---------- */
+.eyebrow { color: var(--muted); font-size: 0.875rem; margin: 8px 0 0; }
+.next-title { font-size: 1.5rem; margin: 4px 0 18px; }
+.stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.stats div { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 12px 6px; text-align: center; }
+.stats b { display: block; font-size: 1.6rem; font-variant-numeric: tabular-nums; line-height: 1.2; }
+.stats span { font-size: 0.78rem; color: var(--muted); }
+.start { display: block; width: 100%; margin-top: 18px; padding: 20px; font-size: 1.2rem; border-radius: 16px; }
+.chip {
+  display: block; margin: 16px auto 0; min-height: 36px; padding: 6px 14px;
+  border-radius: 999px; font-size: 0.85rem; color: var(--muted); background: var(--surface);
+}
+.chip:empty { display: none; }
+
+/* ---------- progress ---------- */
+.unit-row { padding: 10px 0; border-top: 1px solid var(--border); }
+.unit-row:first-child { border-top: none; }
+.unit-head { display: flex; justify-content: space-between; gap: 8px; align-items: baseline; font-size: 0.92rem; }
+.unit-head span:first-child { flex: 1; }
+.unit-head .link { font-size: 0.82rem; }
+.stack { display: flex; height: 8px; border-radius: 4px; overflow: hidden; background: var(--surface-2); margin-top: 6px; }
+.stack i, .legend i { display: block; height: 100%; }
+.mastered { background: var(--ok); }
+.known { background: var(--listen); }
+.learning { background: var(--speak); opacity: 0.7; }
+.legend { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; color: var(--muted); margin-top: 0; }
+.legend i { width: 10px; height: 10px; border-radius: 3px; display: inline-block; margin-left: 6px; }
+.activity { display: flex; align-items: flex-end; gap: 4px; height: 64px; margin-top: 4px; }
+.activity .day { flex: 1; background: var(--ok); border-radius: 3px 3px 0 0; }
+.activity .day.empty { background: var(--surface-2); }
+
+/* ---------- words ---------- */
+#vocabSearch { display: block; width: 100%; }
+#vocabList details { border-top: 1px solid var(--border); padding: 10px 0; }
+#vocabList summary { display: flex; align-items: center; gap: 8px; list-style: none; }
+#vocabList summary::-webkit-details-marker { display: none; }
+#vocabList summary::before { content: "▸"; color: var(--muted); width: 12px; }
+#vocabList details[open] summary::before { content: "▾"; }
+#vocabList summary .unit-name { flex: 1; }
+.study-next { min-height: 32px; padding: 4px 10px; font-size: 0.8rem; font-weight: 500; border-radius: 999px; }
+.study-next.on { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); }
+.vocab-row { display: flex; align-items: center; gap: 12px; padding: 6px 0; }
+.vocab-row .play { width: 44px; height: 44px; min-height: 44px; padding: 0; border-radius: 50%; flex: none; }
+.vocab-text { flex: 1; min-width: 0; }
+.vocab-rom { display: block; font-style: italic; }
+.dot { width: 9px; height: 9px; border-radius: 50%; flex: none; background: var(--surface-2); border: 1px solid var(--border); }
+.dot.mastered, .dot.known, .dot.learning { border: none; }
+
+/* ---------- more ---------- */
+.qr { background: #fff; padding: 8px; border-radius: 10px; width: min(260px, 100%); margin: 8px 0; }
+.qr svg { display: block; width: 100%; height: auto; }
+
+/* ---------- session ---------- */
+#session:not([hidden]) { display: flex; flex-direction: column; min-height: calc(100dvh - 48px); }
+.session-bar { display: flex; align-items: center; gap: 10px; }
+button.icon { min-width: 44px; padding: 8px 10px; border-radius: 12px; font-size: 1.05rem; line-height: 1; }
+button.icon.wide { font-size: 0.85rem; white-space: nowrap; }
+.progress { flex: 1; height: 8px; background: var(--surface-2); border-radius: 4px; overflow: hidden; }
+#bar { height: 100%; width: 0; background: var(--ok); transition: width 0.4s; }
+#unit { margin: 10px 0 0; min-height: 1.3em; }
+.stage { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 8px 0; }
+#orb {
+  --c: var(--listen);
+  width: 180px; height: 180px;
+  border-radius: 50%;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px;
+  border: 3px solid var(--c); color: var(--c);
+  font-weight: 600; text-align: center; padding: 16px;
+  transition: border-color 0.3s, color 0.3s;
+}
+#orb[data-stage="speak"] { --c: var(--speak); animation: pulse 1.4s ease-in-out infinite; }
+#orb[data-stage="grade"] { --c: var(--grade); }
+#orb[data-stage="paused"] { --c: var(--muted); }
+#orb.mic { border-style: dashed; }
+#orb .icon::before { font-size: 2.4rem; content: "👂"; }
+#orb[data-stage="speak"] .icon::before { content: "🗣️"; }
+#orb[data-stage="grade"] .icon::before { content: "⭐"; }
+#orb[data-stage="paused"] .icon::before { content: "⏸️"; }
+@keyframes pulse { 50% { transform: scale(1.04); } }
+@media (prefers-reduced-motion: reduce) { #orb { animation: none !important; } }
+.prompt { text-align: center; font-size: 1.35rem; min-height: 1.9em; margin: 18px 0 0; }
+.peek { text-align: center; color: var(--muted); font-style: italic; min-height: 1.5em; margin: 2px 0; }
+/* Follow-along text: the word being spoken is lit up in the Thai and the romanization. */
+.lyric { text-align: center; margin: 6px 0 0; }
+.lyric p { margin: 0; }
+.lyric-th { font-size: 1.9rem; line-height: 1.6; overflow-wrap: anywhere; }
+.lyric-rom { color: var(--muted); font-size: 1.05rem; line-height: 1.5; }
+.follow .todo, .follow .now, .follow .said { border-radius: 6px; transition: color .12s, background-color .12s, opacity .12s; }
+.follow .todo { opacity: .45; }
+.follow .now { color: var(--accent); background: var(--accent-soft); opacity: 1; box-shadow: 0 0 0 2px var(--accent-soft); }
+/* Words you can tap to hear on their own; the big letter too. */
+.follow .tap, .glyph.tap .char, .card-glyph { cursor: pointer; }
+.follow .tap:hover { text-decoration: underline dotted; text-underline-offset: 4px; }
+.glyph.tap .char:active, .card-glyph:active { transform: scale(.97); }
+/* In the word and letter lists: under the phrase while it plays. */
+.vocab-follow { display: block; margin-top: 4px; }
+.vocab-follow .lyric-th, .vocab-follow .lyric-rom { display: block; }
+.vocab-follow .lyric-th { font-size: 1.4rem; line-height: 1.5; }
+.vocab-follow .lyric-rom { font-size: .95rem; }
+#vocabList .vocab-text:has(.vocab-follow:not([hidden])) > .vocab-rom, .song .vocab-text:has(.vocab-follow:not([hidden])) > .vocab-rom { display: none; } /* the follow-along repeats it */
+.feedback { text-align: center; min-height: 1.5em; margin: 2px 0; font-weight: 600; }
+.links { display: flex; gap: 16px; align-items: center; justify-content: center; color: var(--muted); margin: 4px 0; }
+.bottombar {
+  position: sticky; bottom: 0;
+  display: grid; gap: 8px;
+  padding: 10px 0 calc(10px + env(safe-area-inset-bottom));
+  background: var(--bg);
+}
+.bottombar[hidden] { display: none; }
+.bottombar button { min-height: 60px; font-size: 1.05rem; border-radius: 16px; }
+.grades { grid-template-columns: 1fr 1.4fr 1fr; }
+.row.split > button { flex: 1; }
+#sessionWordsBox { margin-top: 8px; }
+
+/* ---------- tab bar ---------- */
+.tabbar {
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 10;
+  display: flex; justify-content: center;
+  background: var(--surface); border-top: 1px solid var(--border);
+  padding-bottom: env(safe-area-inset-bottom);
+}
+.tabbar[hidden] { display: none; }
+.tabbar button {
+  flex: 1; max-width: 140px; height: var(--tabbar-h);
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px;
+  border: none; border-radius: 0; background: none; color: var(--muted); font-size: 0.75rem;
+}
+.tabbar button span { font-size: 1.3rem; line-height: 1; }
+.tabbar button[aria-current="page"] { color: var(--accent); font-weight: 600; }
+.tabbar button:active { transform: none; }
+button.icon.on { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); font-weight: 600; }
+
+.section-title { margin-top: 24px; }
+.lesson-row { display: flex; align-items: center; gap: 12px; padding: 10px 0; border-top: 1px solid var(--border); }
+.lesson-row:first-child { border-top: none; }
+.lesson-text { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.lesson-row.done b { color: var(--muted); font-weight: 500; }
+
+.lyrics { margin-top: 12px; }
+.section-name { margin: 12px 0 2px; }
+.lyric-row { display: flex; align-items: center; gap: 12px; padding: 6px 0; }
+.lyric-row .play { width: 44px; height: 44px; min-height: 44px; padding: 0; border-radius: 50%; flex: none; }
+.lyric-text { flex: 1; min-width: 0; }
+.lyric-text .thai { font-size: 1.5rem; line-height: 1.4; }
+.lyric-text .vocab-rom .en { font-style: normal; }
+.vocab-text .thai { font-size: 1.35rem; }
+.vocab-text .vocab-rom .en { font-style: normal; }
+/* The letter itself is lit while its name plays: on the lesson screen, the card and the list. */
+.glyph .char.now, .card-glyph.now { border-color: var(--accent); color: var(--accent); background: var(--accent-soft); }
+.letter-glyph.now { color: var(--accent); background: var(--accent-soft); border-radius: 10px; }
+.glyph .char, .card-glyph, .letter-glyph { transition: color .12s, background-color .12s, border-color .12s; }
+.video { position: relative; width: 100%; aspect-ratio: 16 / 9; margin: 12px 0; border-radius: 12px; overflow: hidden; background: #000; }
+.video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.link-btn { display: inline-flex; align-items: center; min-height: 44px; padding: 10px 16px; border: 1px solid var(--border); border-radius: 12px; text-decoration: none; }
+.song details { margin-top: 12px; }
+
+.level-head { margin: 18px 0 4px; font-size: 0.8rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); }
+
+/* A2 material sits on a slightly lighter background (90% of the page colour). */
+:root { --bg-a2: color-mix(in srgb, var(--bg) 90%, #fff); }
+#vocabList details.level-A2, .lesson-row.level-A2 { background: var(--bg-a2); border-radius: 12px; padding-left: 10px; padding-right: 10px; }
+#vocabList details.level-A2 { margin: 6px 0; border-top: none; }
+.lesson-row.level-A2 { margin: 6px 0; border-top: none; }
+body[data-level="A2"] { background: var(--bg-a2); }
+body[data-level="A2"] .bottombar { background: var(--bg-a2); }
+
+
+button.link.who { color: inherit; font-size: inherit; text-decoration: none; border-bottom: 1px dashed var(--muted); padding: 0; }
+button.link.who::after { content: ' ▾'; color: var(--muted); }
+
+.my-link { font-size: 1.05rem; word-break: break-all; margin: 8px 0 0; }
+#backupHelp { margin-top: 12px; padding: 10px 12px; border: 1px solid var(--border); border-radius: 12px; }
+#backupHelp ol { padding-left: 20px; }
+
+/* ---------- letters ---------- */
+/* In a Letters session the orb gives way to the letter itself, big, in the same stage colours. */
+.glyph { --c: var(--listen); display: flex; flex-direction: column; align-items: center; gap: 6px; }
+.glyph[hidden] { display: none; }
+.stage.has-glyph #orb { display: none; }
+.glyph .char {
+  display: flex; align-items: center; justify-content: center;
+  min-width: 180px; min-height: 180px; padding: 0 28px;
+  font-size: 6.5rem; line-height: 1.25; color: var(--text);
+  font-family: var(--hebrew-font);
+  border: 3px solid var(--c); border-radius: 28px; background: var(--surface);
+  transition: border-color 0.3s;
+}
+.glyph .char.hidden-letter { color: var(--muted); font-size: 4rem; }
+.glyph .label { color: var(--c); font-weight: 600; }
+.glyph .label::before { content: "👂 "; }
+.glyph[data-stage="speak"] { --c: var(--speak); }
+.glyph[data-stage="speak"] .char { animation: pulse 1.4s ease-in-out infinite; }
+.glyph[data-stage="speak"] .label::before { content: "🗣️ "; }
+.glyph[data-stage="grade"] { --c: var(--grade); }
+.glyph[data-stage="grade"] .label::before { content: "⭐ "; }
+.glyph[data-stage="paused"] { --c: var(--muted); }
+.glyph[data-stage="paused"] .label::before { content: "⏸️ "; }
+@media (prefers-reduced-motion: reduce) { .glyph .char { animation: none !important; } }
+.stage.has-glyph .prompt { font-size: 1.25rem; margin-top: 12px; }
+.stage.has-glyph .peek { font-style: normal; }
+
+#letterList details { border-top: 1px solid var(--border); padding: 10px 0; }
+#letterList summary { display: flex; align-items: center; gap: 8px; list-style: none; }
+#letterList summary::-webkit-details-marker { display: none; }
+#letterList summary::before { content: "▸"; color: var(--muted); width: 12px; }
+#letterList details[open] summary::before { content: "▾"; }
+#letterList summary .unit-name { flex: 1; }
+.letter-glyph {
+  flex: none; width: 52px; text-align: center; font-size: 1.9rem; line-height: 1.2;
+  font-family: var(--hebrew-font);
+}
+.letter-glyph.cls-mid { color: var(--listen); }
+.letter-glyph.cls-high { color: var(--grade); }
+.letter-glyph.cls-low { color: var(--speak); }
+/* Hebrew: letters in the text colour, the end-of-word forms in stone, the vowel points in blue. */
+.letter-glyph.kind-letter { color: var(--text); }
+.letter-glyph.kind-final { color: var(--speak); }
+.letter-glyph.kind-vowel { color: var(--accent); }
+
+/* A letter from the list, enlarged as a card over the page. */
+.sheet { position: fixed; inset: 0; z-index: 20; display: flex; align-items: center; justify-content: center; padding: 16px; background: rgba(0, 0, 0, 0.45); }
+.sheet[hidden] { display: none; }
+.sheet-card { position: relative; width: min(400px, 100%); max-height: calc(100dvh - 32px); overflow: auto; background: var(--surface); border: 1px solid var(--border); border-radius: 20px; padding: 20px 20px 16px; text-align: center; }
+.sheet-close { position: absolute; top: 10px; right: 10px; }
+.card-glyph-wrap { display: flex; justify-content: center; margin: 8px 0 12px; }
+.card-glyph {
+  display: flex; align-items: center; justify-content: center; min-width: 200px; min-height: 200px; padding: 0 28px;
+  font-size: 8rem; line-height: 1.25; border: 3px solid var(--listen); border-radius: 28px;
+  font-family: var(--hebrew-font);
+}
+.card-glyph.cls-mid { border-color: var(--listen); }
+.card-glyph.cls-high { border-color: var(--grade); }
+.card-glyph.cls-low { border-color: var(--speak); }
+.card-glyph.kind-final { border-color: var(--speak); }
+.card-glyph.kind-vowel { border-color: var(--accent); }
+.card-name { font-size: 1.5rem; font-weight: 600; margin: 0 0 6px; }
+.card-example { margin: 10px 0 0; }
+.card-example .thai { font-size: 1.4rem; margin-right: 6px; }
+.card-example .play { display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px; min-height: 36px; padding: 0; border-radius: 50%; margin-left: 8px; vertical-align: middle; }
+.sheet .row { justify-content: center; align-items: stretch; flex-wrap: nowrap; margin-top: 16px; }
+.sheet .row .grow { flex: 1; }
+#letterList .vocab-row { cursor: pointer; border-radius: 10px; }
+#letterList .vocab-row:hover { background: var(--surface-2); }
+
+/* Tabs inside a screen: Learn / Progress, Settings / Offline & sync / Help. Stays at the top while
+   the page scrolls, so switching never needs a scroll back up. */
+.seg {
+  position: sticky; top: 0; z-index: 5;
+  display: flex; gap: 4px;
+  margin: -12px -16px 12px; padding: 10px 16px;
+  background: var(--bg);
+}
+.seg button {
+  flex: 1; min-height: 40px; padding: 6px 10px;
+  border-radius: 999px; border: 1px solid var(--border);
+  background: var(--surface); color: var(--muted);
+  font-weight: 600; font-size: .95rem; white-space: nowrap;
+}
+.seg button[aria-selected="true"] { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); }
+.seg button:active { transform: none; }
+.pane[hidden] { display: none; }
+
+/* Word card: a tapped word's meaning and where it comes from. Sits above the tab bar. */
+.follow .ety { text-decoration: underline dotted; text-decoration-color: var(--muted); text-underline-offset: 6px; }
+.word-card {
+  position: fixed; z-index: 20; left: 50%; transform: translateX(-50%);
+  bottom: calc(var(--tabbar-h) + 12px + env(safe-area-inset-bottom));
+  width: calc(100% - 32px); max-width: 528px; max-height: 55vh; overflow-y: auto;
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+  box-shadow: 0 8px 28px rgba(0, 0, 0, .18); padding: 14px 16px 12px;
+}
+.word-card[hidden] { display: none; }
+.tabbar[hidden] + .word-card { bottom: calc(16px + env(safe-area-inset-bottom)); }
+.wc-close { position: absolute; top: 8px; right: 8px; min-height: 36px; min-width: 36px; padding: 4px; }
+.word-card p { margin: 0; }
+.wc-head { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; padding-right: 40px; }
+.wc-th { font-size: 1.9rem; line-height: 1.3; padding: 0 6px; min-height: 0; border: 0; background: none; color: var(--text); }
+.wc-th.now, .wc-part.now { color: var(--accent); background: var(--accent-soft); }
+.wc-rom { color: var(--muted); font-size: 1.05rem; }
+.wc-en { font-size: 1.1rem; font-weight: 600; margin-top: 2px !important; }
+.wc-label { color: var(--muted); font-size: .8rem; text-transform: uppercase; letter-spacing: .06em; margin-top: 12px !important; }
+.wc-parts { display: flex; flex-wrap: wrap; align-items: stretch; gap: 6px; margin-top: 6px; }
+.wc-plus { align-self: center; color: var(--muted); }
+.wc-part { display: flex; flex-direction: column; align-items: flex-start; gap: 0; padding: 6px 10px; min-height: 0; text-align: left; border-radius: 10px; }
+.wc-part-th { font-size: 1.25rem; line-height: 1.4; }
+.wc-part-rom { color: var(--muted); font-size: .85rem; }
+.wc-part-en { font-size: .85rem; }
+.wc-note { color: var(--muted); font-size: .9rem; margin-top: 10px !important; }
+.feedback.note-text { color: var(--muted); font-size: .95rem; font-weight: 400; line-height: 1.45; }
+.wc-here { margin-top: 4px !important; font-size: .95rem; }
+.wc-label-inline { color: var(--muted); }
+.wc-usage { color: var(--text); opacity: .85; }
+
+/* ---------- tones: the letters that decide the tone, in colour ---------- */
+:root { --mark: #0a8a5c; --right-bg: #dff3e6; --wrong-bg: #f8dedb; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { --mark: #4fd6a0; --right-bg: #1f3a2b; --wrong-bg: #45231f; }
+}
+/* A word painted by part. A Thai mark cannot be coloured apart from its consonant inside one piece of
+   text (browsers draw the pair as a unit), so the word is drawn three times, one on top of the other:
+   the whole word in the tone-mark colour, then without tone marks, then the plain letters, each in its
+   own colour. Each layer hides the one below, except for the part it leaves out. */
+.tw {
+  position: relative; display: inline-block; white-space: nowrap; line-height: 1.7;
+  font-family: var(--hebrew-font);
+}
+.tw > span { display: block; white-space: nowrap; }
+.tw-marks { color: var(--mark); }
+.tw-signs, .tw-base { position: absolute; left: 0; top: 0; }
+.tw-signs { color: var(--muted); }
+.tw-base span { color: var(--muted); }
+.tw-base.cls-mid .r-init, .tw-base.cls-mid .r-init2 { color: var(--listen); }
+.tw-base.cls-high .r-init, .tw-base.cls-high .r-init2 { color: var(--grade); }
+.tw-base.cls-low .r-init, .tw-base.cls-low .r-init2 { color: var(--speak); }
+.tw-base.cls-high .r-lead { color: color-mix(in srgb, var(--grade) 55%, var(--surface)); }
+.tw-base.cls-mid .r-lead { color: color-mix(in srgb, var(--listen) 55%, var(--surface)); }
+.tw-base .r-final { color: var(--text); }
+.tw-base.dead .r-final { text-decoration: underline; text-decoration-thickness: .06em; text-underline-offset: .16em; }
+.tw-base.has-mark .r-final { color: var(--muted); text-decoration: none; } /* with a mark, the ending decides nothing */
+.tw-base .r-silent { color: color-mix(in srgb, var(--muted) 45%, var(--surface)); }
+.tw.plain .tw-marks, .tw.plain .tw-signs, .tw.plain .tw-base span { color: var(--text) !important; text-decoration: none !important; }
+.tw span { transition: color .25s; }
+.tw-xl { font-size: 4.6rem; line-height: 1.5; }
+.tw-lg { font-size: 2.1rem; }
+.tw-md { font-size: 1.5rem; }
+
+.tone-key { padding-left: 20px; margin: 6px 0 0; }
+.tone-key li { margin: 6px 0; }
+.key { display: inline-block; padding: 0 8px; border-radius: 999px; font-weight: 600; border: 1px solid currentColor; margin: 0 2px; }
+.k-mid { color: var(--listen); } .k-high { color: var(--grade); } .k-low { color: var(--speak); }
+.k-mark { color: var(--mark); font-size: 1.15rem; letter-spacing: .2em; padding-left: 12px; }
+.k-dead { color: var(--text); text-decoration: underline; text-underline-offset: 3px; }
+
+/* The chart: a column per class, a row per mark or ending. */
+.tone-chart { display: grid; grid-template-columns: minmax(64px, .8fr) repeat(3, 1fr); gap: 6px; }
+.tone-chart .th { font-size: .78rem; font-weight: 600; text-align: center; align-self: end; padding-bottom: 2px; }
+.tone-chart .th.mid { color: var(--listen); } .tone-chart .th.high { color: var(--grade); } .tone-chart .th.low { color: var(--speak); }
+.tone-chart .rh { font-size: .78rem; color: var(--muted); align-self: center; line-height: 1.25; }
+.tone-chart .rh b { display: block; font-size: 1.25rem; color: var(--mark); font-weight: 500; line-height: 1.3; }
+.tone-chart .rh b.plain { font-size: .85rem; color: var(--text); font-weight: 600; }
+.tone-cell { display: flex; flex-direction: column; gap: 4px; }
+.tone-cell.none { align-items: center; justify-content: center; color: var(--muted); font-size: .78rem; text-align: center; border: 1px dashed var(--border); border-radius: 12px; min-height: 64px; }
+.tone-item {
+  display: flex; flex-direction: column; align-items: center; gap: 0; width: 100%;
+  min-height: 0; padding: 4px 4px 6px; border-radius: 12px; text-align: center;
+}
+.tone-item.now { border-color: var(--accent); background: var(--accent-soft); }
+.tone-item .rom { font-size: .82rem; color: var(--muted); line-height: 1.2; }
+.tone-item .en { font-size: .8rem; line-height: 1.2; }
+.tone-tag { display: inline-flex; align-items: center; gap: 4px; font-size: .8rem; font-weight: 600; line-height: 1.2; }
+.tone-tag svg { width: 22px; height: 15px; flex: none; }
+.tone-tag path, .tone-chip path { fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+
+.tone-detail { text-align: center; }
+.tone-detail p { margin: 0; }
+.tone-detail .rom, .reveal .rom { color: var(--muted); margin: 0; }
+.tone-chips { display: flex; flex-wrap: wrap; align-items: stretch; justify-content: center; gap: 6px; margin: 8px 0 4px; }
+.tone-chip { display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 4px 10px; border-radius: 12px; border: 1px solid var(--border); background: var(--surface); min-width: 64px; }
+.tone-chip b { font-size: 1.25rem; line-height: 1.5; font-weight: 600; }
+.tone-chip small { font-size: .74rem; color: var(--muted); line-height: 1.25; text-align: center; max-width: 9.5em; }
+.choice[hidden] { display: none; }
+.tone-chip.c-mid b { color: var(--listen); } .tone-chip.c-high b { color: var(--grade); } .tone-chip.c-low b { color: var(--speak); }
+.tone-chip.c-mark b { color: var(--mark); }
+.tone-chip.c-tone { background: var(--surface-2); }
+.tone-chip.c-tone b { font-size: 1rem; }
+.tone-chip.c-tone svg { width: 34px; height: 22px; }
+.tone-op { align-self: center; color: var(--muted); font-weight: 600; }
+
+.tone-set .tone-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(72px, 1fr)); gap: 6px; margin-top: 8px; }
+.tone-set .why { font-size: .74rem; color: var(--muted); line-height: 1.25; margin-top: 2px; }
+.tone-set .play-all { margin-top: 6px; }
+.tone-set .tone-detail { margin: 10px 0 0; border: 0; border-top: 1px solid var(--border); border-radius: 0; padding: 10px 0 0; }
+
+/* Letter card: the tones this letter (or this mark) gives. */
+.card-tones { margin-top: 12px; border-top: 1px solid var(--border); padding-top: 10px; }
+.card-tones[hidden] { display: none; }
+.card-tones .label { font-size: .8rem; color: var(--muted); text-transform: uppercase; letter-spacing: .06em; margin: 0 0 6px; }
+.card-tones .tone-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(72px, 1fr)); gap: 6px; }
+.tone-item .cond { font-size: .74rem; color: var(--muted); line-height: 1.2; }
+.wc-tone { margin-top: 10px; }
+.wc-tone .tone-chips { justify-content: flex-start; }
+
+/* ---------- drills: answers the app checks ---------- */
+.stage.drill #orb { width: 104px; height: 104px; padding: 8px; font-size: .85rem; gap: 0; cursor: pointer; }
+.stage.drill #orb .icon::before { font-size: 1.6rem; }
+.stage.drill { justify-content: flex-start; padding-top: 12px; }
+.stage.drill .prompt { font-size: 1.15rem; margin-top: 10px; min-height: 1.6em; }
+.read-text {
+  font-size: 2.3rem; line-height: 1.6; text-align: center; margin: 8px 0 0; overflow-wrap: anywhere;
+  font-family: var(--hebrew-font);
+}
+.read-text[hidden], .reveal[hidden], .choices[hidden] { display: none; }
+.reveal { text-align: center; margin-top: 4px; }
+.reveal p { margin: 0; }
+.feedback.ok { color: var(--ok); }
+.feedback.bad { color: var(--accent); }
+.choices { display: grid; gap: 8px; width: 100%; margin: 10px 0 4px; }
+.choices.list { grid-template-columns: 1fr; }
+.choices.tones { grid-template-columns: repeat(5, 1fr); gap: 6px; }
+.choices.words { grid-template-columns: repeat(auto-fit, minmax(100px, 1fr)); }
+.choice { min-height: 52px; padding: 8px 10px; border-radius: 14px; text-align: left; line-height: 1.3; }
+.choices.tones .choice, .choices.words .choice { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; text-align: center; padding: 8px 2px; }
+.choices.tones .choice { font-size: .8rem; font-weight: 600; min-height: 64px; }
+.choices.tones .choice svg { width: 34px; height: 22px; }
+.choices.tones .choice path { fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+.choice .rom { font-size: .85rem; color: var(--muted); }
+.choice .en { font-size: .82rem; }
+.choice:disabled { opacity: 1; cursor: default; color: var(--text); }
+.choice.right { border-color: var(--ok); background: var(--right-bg); box-shadow: 0 0 0 1px var(--ok); }
+.choice.wrong { border-color: var(--accent); background: var(--wrong-bg); }
+.choice.now { box-shadow: 0 0 0 3px var(--accent-soft); border-color: var(--accent); }
+/* Letters › Sounds: the two sides of a flashcard */
+.choices.pair { grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); }
+.choices.pair .choice { text-align: center; font-weight: 600; min-height: 56px; }
+.sound-big { font-size: 2.6rem; font-weight: 700; line-height: 1.2; }
+.sound-end { font-weight: 600; margin-top: 4px !important; }
+.sound-groups { display: grid; gap: 8px; }
+.sound-group { display: flex; flex-direction: column; gap: 2px; text-align: left; padding: 10px 14px; border-radius: 14px; }
+.sound-group.weak { background: var(--wrong-bg); }
+.sound-title { display: flex; justify-content: space-between; gap: 10px; font-weight: 600; }
+.sound-title b { font-variant-numeric: tabular-nums; }
+.sound-letters { color: var(--muted); font-size: 1.15rem; line-height: 1.7; }
+.next-btn { grid-column: 1 / -1; min-height: 56px; font-size: 1.05rem; border-radius: 16px; margin-top: 4px; }
+.wide-btn { display: block; width: 100%; margin-top: 10px; min-height: 52px; }
+.drill-stats { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0 0; }
+.drill-stats:empty { display: none; }
+.drill-stat { display: inline-flex; align-items: center; gap: 5px; padding: 3px 9px; border-radius: 999px; background: var(--surface-2); font-size: .8rem; }
+.drill-stat svg { width: 20px; height: 13px; }
+.drill-stat path { fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; }
+.drill-stat b { font-variant-numeric: tabular-nums; }
+.drill-stat.weak { background: var(--wrong-bg); }
+.tabbar button { padding: 0 2px; }
+
+/* The letters of a word as buttons: tap one for its name. */
+.letters-box { margin-top: 8px; }
+.letter-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; }
+.letter-chip {
+  min-width: 44px; min-height: 44px; padding: 0 10px; border-radius: 12px; font-size: 1.5rem; line-height: 1.6;
+  font-family: var(--hebrew-font);
+}
+.letter-chip.c-mid { color: var(--listen); } .letter-chip.c-high { color: var(--grade); } .letter-chip.c-low { color: var(--speak); }
+.letter-chip.c-mark { color: var(--mark); }
+.letter-chip.c-vowel, .letter-chip.c-silent { color: var(--muted); }
+.letter-chip.c-silent { border-style: dashed; }
+.letter-chip.on { border-color: var(--accent); background: var(--accent-soft); }
+.letter-tip { font-size: .9rem; color: var(--muted); margin: 6px 0 0 !important; min-height: 1.4em; text-align: center; }
+.letter-tip b { font-size: 1.15rem; color: var(--text); font-weight: 500; }
+.wc-tone .letter-row { justify-content: flex-start; }
+.wc-tone .letter-tip { text-align: left; }
+
+/* Roots: Words › Roots and the word card's family of words. */
+.root-list { display: grid; gap: 10px; }
+.root-card { padding: 12px 14px; }
+.root-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; margin: 0 0 8px; }
+.root-letters { font-size: 1.6rem; font-weight: 700; color: var(--accent); }
+.root-en { color: var(--muted); }
+.wc-root { font-weight: 700; color: var(--accent); }
+.root-card .wc-parts { flex-wrap: wrap; }
+/* Listen › To him or to her?: the two forms, the one heard marked. */
+.gender-form { margin: 6px 0; padding: 6px 10px; border-radius: 10px; border: 1px solid var(--border); }
+.gender-form.heard { border-color: var(--accent); background: var(--accent-soft); }
+.gender-form .thai { font-size: 1.3rem; margin: 0 6px; }
+/* A short Hebrew word or root inside English text stays in one piece. */
+p > span[lang="pt"] { white-space: nowrap; }
+
+/* Words › Today: the next things to do, in order. */
+.today { margin-top: 16px; padding: 14px 16px 10px; }
+.today-head { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+.today-head .card-title { margin: 0; }
+.today-steps { list-style: none; margin: 10px 0 0; padding: 0; display: grid; gap: 10px; }
+.today-steps li { display: grid; grid-template-columns: 26px 1fr auto; gap: 10px; align-items: center; }
+.today-steps .num { width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center; font-size: .8rem; font-weight: 700;
+  border: 2px solid var(--border); color: var(--muted); }
+.today-steps li.now .num { border-color: var(--accent); background: var(--accent); color: var(--accent-text); }
+.today-steps li.done .num { border-color: var(--ok); color: var(--ok); }
+.today-steps li.done .what { color: var(--muted); }
+.today-steps .what { min-width: 0; font-size: .92rem; }
+.today-steps .what b { display: block; }
+.today-steps .what span { color: var(--muted); font-size: .85rem; }
+.today-steps .opt { font-size: .7rem; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin-left: 6px; font-weight: 600; }
+.today-steps button { white-space: nowrap; }
+/* The short guide. */
+.guide-card { text-align: left; }
+.guide-card h2 { margin: 4px 0 12px; font-size: 1.3rem; padding-right: 36px; }
+.guide-steps { padding-left: 20px; margin: 0 0 12px; display: grid; gap: 10px; }
+.guide-card .wide-btn { width: 100%; margin-top: 8px; }
