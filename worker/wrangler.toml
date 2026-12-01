@@ -15,4 +15,4 @@ new_sqlite_classes = ["Learner"]
 
 [vars]
 # Origins allowed to call the API (comma-separated).
-ALLOWED_ORIGINS = "https://businessempirehtml.github.io,http://localhost:8765,http://127.0.0.1:8765"
+ALLOWED_ORIGINS = "https://thebest1278.github.io,https://businessempirehtml.github.io,http://localhost:8765,http://127.0.0.1:8765"
