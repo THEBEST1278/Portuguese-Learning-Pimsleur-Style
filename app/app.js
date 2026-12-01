@@ -311,7 +311,9 @@
     const inStage = !target;
     if (inStage) {
       if (!reveal || !run) return hideLyric();
-      target = glyphOn ? { box: ui.lyric, th: unshown(), rom: ui.lyricRom, glyph: ui.glyphText } : { box: ui.lyric, th: ui.lyricTh, rom: ui.lyricRom, en: ui.prompt };
+      // With a letter up, the spoken name is not shown again in the language's script, except where the
+      // name is a key word worth reading (Portuguese: casa for a).
+      target = glyphOn ? { box: ui.lyric, th: (LANG.letters?.spoken === false ? ui.lyricTh : unshown()), rom: ui.lyricRom, glyph: ui.glyphText } : { box: ui.lyric, th: ui.lyricTh, rom: ui.lyricRom, en: ui.prompt };
       ui.lyricTh.textContent = '';
     }
     hideLyric();
@@ -1046,6 +1048,8 @@
     it.same && `sounds like ${it.same}`, it.note].filter(Boolean).join(' · ');
   // What the narrator says about it.
   const sameName = th => (LT.spoken === false ? th : letterRom(th));
+  // Under the big letter: its name (Hebrew), or its key word and how to say it (Portuguese: casa · KA-za).
+  const letterShown = it => (LT.spoken === false ? `${it.name} · ${it.rom}` : it.rom);
   const letterSay = it => `${it.say}.` + (it.same ? ` It sounds the same as ${sameName(it.same)}.` : '')
     + (it.final ? ` At the end of a word it is written differently: ${sameName(it.final)}.` : '') + (it.note ? ` ${it.note[0].toUpperCase() + it.note.slice(1)}.` : '');
   let glyphOn = false;
@@ -1088,14 +1092,14 @@
       await en(LETTER_GROUPS[it.group].title.replace('·', '.'));
     }
     const v = voiceFolder();
-    stageLetter('listen', 'Listen', it.th, it.rom, letterDesc(it));
+    stageLetter('listen', 'Listen', it.th, letterShown(it), letterDesc(it));
     await en(LT.intro ? LT.intro(letterKind(it)) : `This ${letterKind(it)} is called:`);
     await sayLetter(it, v); await wait(500);
     await en(letterSay(it));
     await sayExample(it, v);
-    stageLetter('listen', 'Listen', it.th, it.rom, letterDesc(it));
+    stageLetter('listen', 'Listen', it.th, letterShown(it), letterDesc(it));
     await sayLetter(it, v);
-    stageLetter('speak', 'Repeat', it.th, it.rom, letterDesc(it));
+    stageLetter('speak', 'Repeat', it.th, letterShown(it), letterDesc(it));
     await wait(repeatGap(it.name));
     introduced(s, it.id);
   }
@@ -1114,10 +1118,10 @@
       await en(LT.ask ? LT.ask(kind) : `What is this ${kind} called?`);
       stageLetter('speak', 'Say its name', it.th, '', '');
       await wait(S.pause * 1000);
-      stageLetter('listen', 'Listen', it.th, it.rom, letterDesc(it));
+      stageLetter('listen', 'Listen', it.th, letterShown(it), letterDesc(it));
       await sayLetter(it, v);
       await en(letterSay(it));
-      stageLetter('speak', 'Repeat', it.th, it.rom, letterDesc(it));
+      stageLetter('speak', 'Repeat', it.th, letterShown(it), letterDesc(it));
       await sayLetter(it, v);
       await wait(repeatGap(it.name));
     } else {
@@ -1127,7 +1131,7 @@
       await sayLetter(it, v);
       stageLetter('speak', 'Picture it', '?', it.rom, '');
       await wait(S.pause * 1000);
-      stageLetter('listen', 'Listen', it.th, it.rom, letterDesc(it));
+      stageLetter('listen', 'Listen', it.th, letterShown(it), letterDesc(it));
       await sayLetter(it, v);
       await en(letterSay(it));
       await wait(500);
