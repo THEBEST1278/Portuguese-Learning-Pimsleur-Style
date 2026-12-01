@@ -16,7 +16,7 @@ For each phrase, please check:
    *o-bri-GA-du*, *BO-a NOY-tchi*. Is the stress right? Does it give a fair idea of the sound?
 4. **The English meaning** and the short notes the narrator reads.
 
-You can open an issue or a pull request on GitHub, or simply write to **hebrewlearning505@gmail.com**
+You can open an issue or a pull request on GitHub, or simply write to **portugueselearning1278@gmail.com**
 with the phrase id (like `all-good-q`) and your correction. This is a volunteer project; volunteers are
 not paid.
 
