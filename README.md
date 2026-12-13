@@ -86,7 +86,7 @@ Wherever a volunteer has recorded a phrase, the app plays their recording instea
   the feira, directions, buses and Uber, the airport, the hotel, family, free time and futebol, days and
   time, weather, feelings, health, the phone and zap, holidays and Carnaval, faith, reactions, around
   town, problems, opinions), each with a Talk conversation.
-- **Phase 3:** spelling and sounds (Letters), Sounds flashcards, Read, a printable chart.
+- **Phase 3:** spelling and sounds (Letters), Sounds flashcards and a list of every sound (the spelling that makes it, like the lh in trabalho, stands out in each word and lights up while it is said), Read, a printable chart.
 - **Phase 4:** Listen drills (to him or to her, 12 sound pairs, 72 new sentences in 17 sets) and 12 word patterns.
 - **Phase 5:** A2, Units 29 to 38 (past and future, want to / need to / can, a day's routine, the three
   kinds of verbs, but / because / if, already / never, telling a story), the How to use guide and Today
@@ -155,7 +155,8 @@ GitHub plan the repository must be public. Personal links (`<site>/dana`) work t
 **Sync between devices** runs on a small Cloudflare Worker (`worker/`). Its address is `syncUrl` in
 `app/lang.js`, and it only accepts requests from the sites in `ALLOWED_ORIGINS` in
 `worker/wrangler.toml`. A learner's progress is kept under the name in their personal link, so the same
-link on a phone and a laptop shares progress, live. There are no passwords: the link is the key. To
+link on a phone and a laptop shares progress, live. There are no passwords: the link is the key. On a new
+device, the first screen also takes the name from a link (*Already learning on another device?*). To
 redeploy: `cd worker && npm install && npx wrangler deploy`.
 
 ## License
