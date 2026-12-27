@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Learn Portuguese by Ear</title>
   <meta name="description" content="Free audio-first Brazilian Portuguese course: listen, recall out loud, and review with spaced repetition. No reading required.">
-  <link rel="stylesheet" href="app/style.css?v=20">
+  <link rel="stylesheet" href="app/style.css?v=21">
   <link rel="manifest" href="manifest.webmanifest">
   <meta name="theme-color" content="#0b7a3b">
   <link rel="icon" type="image/png" href="app/icons/icon-192.png">
@@ -80,6 +80,7 @@
           <button id="startNew">New words only</button>
         </div>
         <p id="estimate" class="muted small center"></p>
+        <p id="forecast" class="muted small center"></p>
         <!-- Today: what to do next, in order, so the app never asks "where do I start?" -->
         <div id="today" class="card today">
           <div class="today-head">
@@ -180,6 +181,7 @@
           <button id="startLettersNew">New letters only</button>
         </div>
         <p id="lettersEstimate" class="muted small center"></p>
+        <p id="lettersForecast" class="muted small center"></p>
         <p class="muted small">You know the alphabet already: this is how Brazilians say it. Each spelling pops up big while you hear it in a key word, with what to do with your mouth. Two cards each: <i>How do you say this?</i> for reading, <i>Which spelling makes this sound?</i> for writing. Turn on <b>Auto</b> to listen hands-free. The vowels come first, then the nasal sounds (<span lang="pt">ão</span>, <span lang="pt">ã</span>, <span lang="pt">õe</span>), then the letters that sound different from English (<span lang="pt">lh</span>, <span lang="pt">nh</span>, <span lang="pt">r</span>, <span lang="pt">ti</span>, <span lang="pt">de</span>…). <b>Read</b> gives you phrases you already know by ear, to read aloud. There is also a <a href="printables/alphabet.html">printable chart</a>.</p>
 
         <h2 class="card-title section-title">All letters</h2>
@@ -269,6 +271,24 @@
         <p class="small">Sentences you have never heard, built from words you know. Listen, then pick the meaning. They are not in the lessons, so you have to understand them, not remember them.</p>
         <p id="sentenceStats" class="muted small"></p>
         <button id="startSentences" class="primary wide-btn">▶&nbsp; Start · 10 sentences</button>
+      </div>
+      <div class="card">
+        <h2 class="card-title">Build the sentence</h2>
+        <p class="small">You see the meaning. Say it out loud, then put the words in order; two of them don't belong. Tap a word to hear it.</p>
+        <p id="sentenceBuildStats" class="muted small"></p>
+        <button id="startSentenceBuild" class="primary wide-btn">▶&nbsp; Start · 8 sentences</button>
+      </div>
+      <div class="card">
+        <h2 class="card-title">Fill in the blank</h2>
+        <p class="small">A sentence with one word missing, and its meaning. Pick the word that fits.</p>
+        <p id="clozeStats" class="muted small"></p>
+        <button id="startCloze" class="primary wide-btn">▶&nbsp; Start · 10 sentences</button>
+      </div>
+      <div class="card">
+        <h2 class="card-title">Write what you hear</h2>
+        <p class="small">Dictation. A sentence plays with nothing on the screen. Put it together word by word; tap the circle to hear it again as often as you like.</p>
+        <p id="dictationStats" class="muted small"></p>
+        <button id="startDictation" class="primary wide-btn">▶&nbsp; Start · 8 sentences</button>
       </div>
     </section>
 
@@ -371,7 +391,7 @@
           <p class="small"><b>Words</b> is audio flashcards with spaced repetition. Every phrase has two cards: <i>What does this mean?</i> trains your ear, <i>How do you say…?</i> trains your mouth. Each card comes back just before you'd forget it. Rate it Again, Good or Easy; <b>Auto</b> hides the buttons, marks everything OK and keeps going. <b>I know this</b> skips a phrase for a week. <b>Learn</b> next to a unit in the list starts that unit now (and the daily Start carries on with it); <b>Replay</b> runs a finished unit again as practice, without changing when its words come back.</p>
           <p class="small"><b>Him or her?</b> Some Portuguese words change with who is speaking and who is listening: <span lang="pt">obrigado</span> or <span lang="pt">obrigada</span>, <span lang="pt">cansado</span> or <span lang="pt">cansada</span>. The course teaches your own forms (I speak as, in Settings) and the forms for the person you're talking to (I'm talking to). When a phrase depends on the listener, the question says so: <i>are you tired? (to a woman)</i>.</p>
           <p class="small"><b>Letters</b> teaches how Brazilians say the letters you already know: the vowels, the nasal sounds, and the spellings that sound different from English. <b>Letters › Sounds</b> is quick flashcards for them. <b>Letters › Read</b> shows phrases you already know by ear, written, to read aloud.</p>
-          <p class="small"><b>Listen</b> is practice the app marks for you. <i>To him or to her?</i> plays a phrase and asks who it is said to. <i>Tricky sounds</i> plays one of two words that sound alike to an English ear. <i>New sentences</i> plays a sentence you have never heard, made from words you know, and asks what it means.</p>
+          <p class="small"><b>Listen</b> is practice the app marks for you. <i>To him or to her?</i> plays a phrase and asks who it is said to. <i>Tricky sounds</i> plays one of two words that sound alike to an English ear. <i>New sentences</i> plays a sentence you have never heard, made from words you know, and asks what it means. The same sentences come back in three more drills: <i>Build the sentence</i> gives you the meaning and you put the words in order, <i>Fill in the blank</i> asks for the missing word, and <i>Write what you hear</i> is dictation.</p>
           <p class="small"><b>Words › Roots</b> shows families of words built on the same three-letter root.</p>
           <p class="small"><b>Song</b> teaches a song line by line, by ear, then links to it sung. A song's key words also join Words.</p>
           <p class="small"><b>Talk</b> is a Pimsleur-style lesson for each unit, about 20–30 minutes, no buttons needed:</p>
@@ -390,7 +410,7 @@
             <li><b>15 minutes every day</b> beats 2 hours on Sunday. Keep the streak.</li>
             <li><b>Use it immediately.</b> Say today's phrases to a Brazilian, a friend, or yourself in the mirror.</li>
           </ul>
-          <p class="muted small">Keys: <kbd>1</kbd> Again · <kbd>2</kbd> Good · <kbd>3</kbd> Easy · <kbd>N</kbd> next · <kbd>K</kbd> know it · <kbd>A</kbd> auto · <kbd>V</kbd> voice · <kbd>R</kbd> replay · <kbd>Space</kbd> pause · <kbd>Esc</kbd> end</p>
+          <p class="muted small">Keys: <kbd>1</kbd> Again · <kbd>2</kbd> Good · <kbd>3</kbd> Easy · <kbd>N</kbd> next · <kbd>K</kbd> know it · <kbd>A</kbd> auto · <kbd>V</kbd> voice · <kbd>R</kbd> replay · <kbd>⇧R</kbd> slow · <kbd>Space</kbd> pause · <kbd>Esc</kbd> end</p>
         </div>
         <p class="center small muted"><span id="appVersion"></span> · <button id="checkUpdate" class="link">Check for updates</button> <span id="updateStatus"></span></p>
         <div class="card volunteer">
@@ -433,7 +453,9 @@
         <p class="links">
           <button id="knowLink" class="link">I know this</button>
           <button id="replay" class="link">Replay</button>
+          <button id="replaySlow" class="link" aria-label="Replay slowly">🐢 Slow</button>
           <button id="nextLink" class="link">Next ▸</button>
+          <button id="pauseLink" class="link phone-only">⏸ Pause</button>
         </p>
         <p id="count" class="muted small center"></p>
       </div>
@@ -498,19 +520,19 @@
     <div id="wordCardBody"></div>
   </div>
 
-  <script src="app/lang.js?v=20"></script>
-  <script src="app/course.js?v=20"></script>
-  <script src="app/dialogues.js?v=20"></script>
-  <script src="app/songs.js?v=20"></script>
-  <script src="app/letters.js?v=20"></script>
-  <script src="app/audio-manifest.js?v=20"></script>
-  <script src="app/audio-timing.js?v=20"></script>
-  <script src="app/audio-fixed.js?v=20"></script>
-  <script src="app/native-audio.js?v=20"></script>
-  <script src="app/etymology.js?v=20"></script>
-  <script src="app/lexicon.js?v=20"></script>
-  <script src="app/tones.js?v=20"></script>
-  <script src="app/drills.js?v=20"></script>
-  <script src="app/app.js?v=20"></script>
+  <script src="app/lang.js?v=21"></script>
+  <script src="app/course.js?v=21"></script>
+  <script src="app/dialogues.js?v=21"></script>
+  <script src="app/songs.js?v=21"></script>
+  <script src="app/letters.js?v=21"></script>
+  <script src="app/audio-manifest.js?v=21"></script>
+  <script src="app/audio-timing.js?v=21"></script>
+  <script src="app/audio-fixed.js?v=21"></script>
+  <script src="app/native-audio.js?v=21"></script>
+  <script src="app/etymology.js?v=21"></script>
+  <script src="app/lexicon.js?v=21"></script>
+  <script src="app/tones.js?v=21"></script>
+  <script src="app/drills.js?v=21"></script>
+  <script src="app/app.js?v=21"></script>
 </body>
 </html>
