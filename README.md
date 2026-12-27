@@ -110,6 +110,7 @@ app/lexicon.js          the meaning of each word, for the word card
 app/letters.js          spelling and sounds, for the Letters tab
 app/tones.js            the sound pairs for Listen › Tricky sounds (Portuguese has no tones)
 app/drills.js           sentences for Listen: New sentences, Build, Fill in the blank, Write what you hear
+app/texts.js            short texts to read, with questions (Letters › Read)
 app/etymology.js        word stories, and the word patterns (Words › Patterns)
 app/songs.js            the songs
 app/native-audio.js     which phrases have native recordings (written by tools/add_native.py)

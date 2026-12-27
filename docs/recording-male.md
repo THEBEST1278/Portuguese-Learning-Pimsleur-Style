@@ -1,6 +1,6 @@
 # Phrases to record: male voice
 
-For a man: these are the forms a man says. 0 of 750 recorded so far.
+For a man: these are the forms a man says. 0 of 765 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -950,3 +950,23 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `623aeb8c53` | hora | Ó-ra | example for h: hour |  |
 | `fc42828ba3` | queijo | KEY-zhu | name of qu (letter) |  |
 | `0dfe88860a` | quem | kẽy | example for qu: who |  |
+
+## Short texts
+
+| File name | Portuguese | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `b63b53367b` | aberto | a-BÉR-tu | Signs in town: Open |  |
+| `bd35b36064` | fechado hoje | fe-SHA-du O-zhi | Signs in town: Closed today |  |
+| `a55079e6b8` | saída | sa-I-da | Signs in town: Exit |  |
+| `b36a4b1fba` | farmácia | far-MA-sya | Signs in town: Pharmacy |  |
+| `307390da30` | oi! desculpa, estou atrasado. | oy! djis-KUW-pa, is-TOW a-tra-ZA-du. | A friend who's late: Hi! Sorry, I'm late. |  |
+| `871ffe7189` | está chovendo muito. | is-TA sho-VẼ-du MŨY-tu. | A friend who's late: It's raining a lot. |  |
+| `baba28ca20` | estou no ônibus. | is-TOW nu Ô-ni-bus. | A friend who's late: I'm on the bus. |  |
+| `2ef11d6650` | chego no café em dez minutos. | SHE-gu nu ka-FÉ ẽy déys mi-NU-tus. | A friend who's late: I'll be at the café in ten minutes. |  |
+| `350dce4e85` | estou com muita fome! até logo! | is-TOW kõ MŨY-ta FÓ-mi! a-TÉ LO-gu! | A friend who's late: I'm very hungry! See you soon! |  |
+| `10a23d1ea4` | um dia, a Júlia foi no mercado. | ũ DJI-a, a ZHU-lya foy nu mer-KA-du. | The lost wallet: One day Júlia went to the market. |  |
+| `7b4542051b` | de repente ela disse: "onde está a minha carteira?" | dji he-PẼ-tchi É-la DJI-si: "Õ-dji is-TA a MI-nha kar-TEY-ra?" | The lost wallet: Suddenly she said: “Where is my wallet?” |  |
+| `193e1cae6a` | ela estava muito preocupada. | É-la is-TA-va MŨY-tu pre-o-ku-PA-da. | The lost wallet: She was very worried. |  |
+| `f693e4f038` | um homem disse: "essa é a sua carteira?" | ũ O-mẽy DJI-si: "É-sa é a SU-a kar-TEY-ra?" | The lost wallet: A man said: “Is this your wallet?” |  |
+| `ec69861327` | "sim! obrigada!", disse a Júlia. | "sĩ! o-bri-GA-da!", DJI-si a ZHU-lya. | The lost wallet: “Yes! Thank you!” said Júlia. |  |
+| `5c1835147d` | no final ela estava feliz. "graças a Deus!" | nu fi-NAW É-la is-TA-va fe-LIS. "GRA-sas a dews!" | The lost wallet: In the end she was happy. “Thank God!” |  |

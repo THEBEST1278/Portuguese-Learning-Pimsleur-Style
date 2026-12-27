@@ -546,3 +546,20 @@ window.LEXICON = {
   "vivo": {"en": "alive, living", "match": ["living"]},
   "volta": {"en": "a turn; a return", "match": ["turn"]}
 };
+
+// Words of the short texts (texts.js).
+Object.assign(window.LEXICON, {
+  "Ana": { en: "Ana (a name)", match: ["ana"] },
+  "professora": { en: "a teacher (a woman)", match: ["a teacher"] },
+  "ovos": { en: "eggs", match: ["eggs"] },
+  "compra": { en: "buy!; (he, she) buys", match: ["buy"] },
+  "comida": { en: "food", match: ["food"] },
+  "barata": { en: "cheap", match: ["cheap"] },
+  "sua": { en: "your; his, her", match: ["your"] },
+  "disse": { en: "(he, she) said", match: ["said"] },
+  "febre": { en: "a fever", match: ["a fever"] },
+  "bebe": { en: "drink!", match: ["drink"] },
+  "dorme": { en: "sleep!; (he, she) sleeps", match: ["sleep"] },
+  "Júlia": { en: "Júlia (a name)", match: ["júlia"] },
+  "homem": { en: "a man", match: ["a man"] },
+});

@@ -1,6 +1,6 @@
 # Phrases to record: female voice
 
-For a woman: these are the forms a woman says. 0 of 751 recorded so far.
+For a woman: these are the forms a woman says. 0 of 783 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -951,3 +951,40 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `623aeb8c53` | hora | Ó-ra | example for h: hour |  |
 | `fc42828ba3` | queijo | KEY-zhu | name of qu (letter) |  |
 | `0dfe88860a` | quem | kẽy | example for qu: who |  |
+
+## Short texts
+
+| File name | Portuguese | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `b63b53367b` | aberto | a-BÉR-tu | Signs in town: Open |  |
+| `bd35b36064` | fechado hoje | fe-SHA-du O-zhi | Signs in town: Closed today |  |
+| `a55079e6b8` | saída | sa-I-da | Signs in town: Exit |  |
+| `b36a4b1fba` | farmácia | far-MA-sya | Signs in town: Pharmacy |  |
+| `272e66e96c` | oi! meu nome é Ana. | oy! mew NO-mi é A-na. | Ana introduces herself: Hello! My name is Ana. |  |
+| `e69f645b8b` | eu moro em São Paulo. | ew MÓ-ru ẽy sãw PAW-lu. | Ana introduces herself: I live in São Paulo. |  |
+| `3f4137651b` | tenho trinta anos e sou professora. | TE-nhu TRĨ-ta A-nus i sow pru-fe-SO-ra. | Ana introduces herself: I'm thirty, and I'm a teacher. |  |
+| `1beb3f5753` | sou casada e tenho dois filhos. | sow ka-ZA-da i TE-nhu doys FI-lyus. | Ana introduces herself: I'm married and I have two children. |  |
+| `9eb70e3398` | eu gosto de música. | ew GÓS-tu dji MU-zi-ka. | Ana introduces herself: I like music. |  |
+| `eda92094c2` | por favor, vai no mercado. | pur fa-VOR, vay nu mer-KA-du. | A shopping list: Please go to the market. |  |
+| `3c67aee0ca` | a gente precisa de pão, leite e ovos. | a ZHẼ-tchi pre-SI-za dji pãw, LEY-tchi i Ó-vus. | A shopping list: We need bread, milk and eggs. |  |
+| `3eb99954de` | e um quilo de tomate. | i ũ KI-lu dji to-MA-tchi. | A shopping list: And a kilo of tomatoes. |  |
+| `2fd3bd112b` | não compra peixe: é caro demais. | nãw KÕ-pra PEY-shi: é KA-ru dji-MAYS. | A shopping list: Don't buy fish: it's too expensive. |  |
+| `efa0e50fc9` | obrigada! até hoje à noite. | o-bri-GA-da! a-TÉ O-zhi a NOY-tchi. | A shopping list: Thank you! See you this evening. |  |
+| `579a7b7af3` | oi! agora estou em Salvador. | oy! a-GÓ-ra is-TOW ẽy saw-va-DOR. | A message from Salvador: Hi! I'm in Salvador now. |  |
+| `71d2f4df55` | é a minha primeira vez aqui, e é muito lindo. | é a MI-nha pri-MEY-ra vez a-KI, i é MŨY-tu LĨ-du. | A message from Salvador: This is my first time here, and it's very beautiful. |  |
+| `f6efa5d898` | ontem fui no museu. | Õ-tẽy fuy nu mu-ZEW. | A message from Salvador: Yesterday I went to the museum. |  |
+| `2c9610a544` | a comida é muito boa, e é barata. | a ku-MI-da é MŨY-tu BO-a, i é ba-RA-ta. | A message from Salvador: The food is very good, and it's cheap. |  |
+| `16b5f267c2` | amanhã vai chover, então vou ficar no hotel. | a-ma-NHÃ vay sho-VER, ẽ-TÃW vow fi-KAR nu o-TÉW. | A message from Salvador: Tomorrow it will rain, so I'm staying at the hotel. |  |
+| `12c618ae71` | estou com saudade de você! | is-TOW kõ saw-DA-dji dji vo-SE! | A message from Salvador: I miss you! |  |
+| `0ab3113324` | oi, meu amor! como você está hoje? | oy, mew a-MOR! KO-mu vo-SE is-TA O-zhi? | A message from Grandma: Hello, my dear! How are you today? |  |
+| `4162a8705e` | sua mãe disse que você está com febre. | SU-a mãy DJI-si ki vo-SE is-TA kõ FÉ-bri. | A message from Grandma: Your mum says you have a fever. |  |
+| `7ca25daa4d` | bebe chá e dorme muito. | BÉ-bi sha i DÓR-mi MŨY-tu. | A message from Grandma: Drink tea and sleep a lot. |  |
+| `e9114d0e87` | não vai pro trabalho amanhã. | nãw vay pru tra-BA-lyu a-ma-NHÃ. | A message from Grandma: Don't go to work tomorrow. |  |
+| `c90371ba30` | eu oro por você todo dia. | ew Ó-ru pur vo-SE TO-du DJI-a. | A message from Grandma: I pray for you every day. |  |
+| `10a9c1690a` | melhoras! Deus te abençoe! | me-LYÓ-ras! dews tchi a-bẽ-SO-i! | A message from Grandma: Get well soon. God bless you! |  |
+| `10a23d1ea4` | um dia, a Júlia foi no mercado. | ũ DJI-a, a ZHU-lya foy nu mer-KA-du. | The lost wallet: One day Júlia went to the market. |  |
+| `7b4542051b` | de repente ela disse: "onde está a minha carteira?" | dji he-PẼ-tchi É-la DJI-si: "Õ-dji is-TA a MI-nha kar-TEY-ra?" | The lost wallet: Suddenly she said: “Where is my wallet?” |  |
+| `193e1cae6a` | ela estava muito preocupada. | É-la is-TA-va MŨY-tu pre-o-ku-PA-da. | The lost wallet: She was very worried. |  |
+| `f693e4f038` | um homem disse: "essa é a sua carteira?" | ũ O-mẽy DJI-si: "É-sa é a SU-a kar-TEY-ra?" | The lost wallet: A man said: “Is this your wallet?” |  |
+| `ec69861327` | "sim! obrigada!", disse a Júlia. | "sĩ! o-bri-GA-da!", DJI-si a ZHU-lya. | The lost wallet: “Yes! Thank you!” said Júlia. |  |
+| `5c1835147d` | no final ela estava feliz. "graças a Deus!" | nu fi-NAW É-la is-TA-va fe-LIS. "GRA-sas a dews!" | The lost wallet: In the end she was happy. “Thank God!” |  |
