@@ -33,6 +33,10 @@ anyone who likes to see the road ahead. About 15 to 30 minutes a day.
 Units 25 to 28 finish A1. Then A2 (Units 29 to 38) teaches the past and the future, and the three kinds
 of verbs, all by ear. And learn a song: *Ciranda, cirandinha* is the easiest place to start.
 
+B1 (Units 39 to 50) comes after that: how things used to be (*a gente morava no interior*), wishes (*quero que
+você venha*), what if (*se eu tivesse tempo, eu iria*), and real situations such as renting a place or a job
+interview. The conversations are longer. If the verbs feel like a lot, go back to Units 29 to 38 for a week first.
+
 ## Tips
 
 - **Always out loud.** Whispering or thinking the answer doesn't build the mouth memory you need.

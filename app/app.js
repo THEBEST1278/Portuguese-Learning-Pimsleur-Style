@@ -59,7 +59,7 @@
   const unitIndex = key => UNITS.findIndex(x => x.key === key);
   const A1_KEYS = new Set(['greetings','getting-by','numbers','money','food-shopping','want-have-can','question-words','verbs','airport','transport','getting-around','places','hotel','ordering-food','street-food','clothes','about-you','family','friends','small-talk','reactions','time-feelings','days-times','telling-time','weather','health','massage','beaches','temples','phone','comparing']);
   const levelOf = unit => unit.level || (unit.song ? 'Songs' : A1_KEYS.has(unit.key) ? 'A1' : 'A2');
-  const LEVEL_NAMES = { A1: 'A1 · Beginner', A2: 'A2 · Elementary', Songs: 'Songs' };
+  const LEVEL_NAMES = { A1: 'A1 · Beginner', A2: 'A2 · Elementary', B1: 'B1 · Intermediate', Songs: 'Songs' };
   // v3: lessons used to be keyed by unit number; units now carry a stable key so they can be reordered.
   if (!(store.lessonsV >= 3)) {
     const OLD = ['greetings','getting-by','food-shopping','numbers','money','want-have-can','getting-around','transport','hotel','ordering-food','about-you','time-feelings','health','small-talk','question-words','verbs','days-times','places','street-food','clothes','massage','beaches','temples','phone','friends','reactions','family','telling-time','airport','comparing'];
@@ -1866,11 +1866,11 @@
   $('guide').onclick = e => { if (e.target === $('guide')) closeGuide(); };
   document.addEventListener('keydown', e => { if (e.key === 'Escape' && !$('guide').hidden) { closeGuide(); e.stopImmediatePropagation(); } }, true);
 
-  // Talk lessons in two tabs, A1 and A2; the tab shows the level, so no headings in the lists.
+  // Talk lessons in tabs, A1, A2 and B1; the tab shows the level, so no headings in the lists.
   function renderLessons() {
-    const lists = { A1: $('lessonListA1'), A2: $('lessonListA2') };
+    const lists = { A1: $('lessonListA1'), A2: $('lessonListA2'), B1: $('lessonListB1') };
     // A level with no lessons yet has no tab.
-    for (const lv of ['A1', 'A2']) { const b = document.querySelector(`#talk .seg [data-pane="${lv}"]`); if (b) b.hidden = !UNITS.some(u => levelOf(u) === lv && DIALOGUES[u.key]); }
+    for (const lv of ['A1', 'A2', 'B1']) { const b = document.querySelector(`#talk .seg [data-pane="${lv}"]`); if (b) b.hidden = !UNITS.some(u => levelOf(u) === lv && DIALOGUES[u.key]); }
     Object.values(lists).forEach(l => { l.innerHTML = ''; });
     // Open on the level of the next lesson until a tab is picked by hand.
     const t = nextTalk();
@@ -3527,7 +3527,7 @@
     $('textsBox').hidden = !TEXTS.length;
     box.textContent = '';
     const next = nextText();
-    for (const level of ['A1', 'A2']) {
+    for (const level of ['A1', 'A2', 'B1']) {
       const texts = TEXTS.filter(t => t.level === level);
       if (!texts.length) continue;
       box.append(h('p', 'level-head', LEVEL_NAMES[level]));

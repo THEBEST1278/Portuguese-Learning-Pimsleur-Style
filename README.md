@@ -93,6 +93,10 @@ Wherever a volunteer has recorded a phrase, the app plays their recording instea
 - **Phase 5:** A2, Units 29 to 38 (past and future, want to / need to / can, a day's routine, the three
   kinds of verbs, but / because / if, already / never, telling a story), the How to use guide and Today
   card, five songs, and sync between devices.
+- **Phase 6:** B1, Units 39 to 50 (how things used to be, what was going on, what had already happened,
+  wishes, opinions, what if, renting a place, work, complaints, the doctor, saying what others said,
+  sharing your faith): 144 phrases, 12 longer conversations, 60 new sentences and 5 longer texts to
+  read. No native speaker has read this level yet.
 
 See the [roadmap](https://claude.ai/artifact/PjR9rptqRiZUbK3XbZJXmd).
 

@@ -1,6 +1,6 @@
 # Phrases to record: male voice
 
-For a man: these are the forms a man says. 0 of 765 recorded so far.
+For a man: these are the forms a man says. 0 of 1213 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -892,6 +892,504 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `d80d3cfeaa` | e no final? | i nu fi-NAW? | conversation: And in the end? |  |
 | `1ebfaec1aa` | no final, cheguei! só isso. | nu fi-NAW, she-GEY! só I-su. | conversation: In the end, I made it! That's all. |  |
 
+## Unit 39 · How it used to be
+
+| File name | Portuguese | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `81c0a04720` | quando eu era criança | KWÃ-du ew É-ra kri-Ã-sa | when I was a child |  |
+| `71ed840b71` | eu era criança | ew É-ra kri-Ã-sa | part of: when I was a child |  |
+| `ffcd8382f9` | a gente morava no interior | a ZHẼ-tchi mo-RA-va nu ĩ-te-ri-OR | we used to live in the countryside |  |
+| `80247e3c15` | no interior | nu ĩ-te-ri-OR | part of: we used to live in the countryside |  |
+| `9448f93645` | a gente mora |  | example in the note for: we used to live in the countryside |  |
+| `497cb13e5c` | a gente morava |  | example in the note for: we used to live in the countryside |  |
+| `e52047059e` | antes eu jogava futebol | Ã-tchis ew zho-GA-va fu-tchi-BÓW | I used to play soccer |  |
+| `7868d730e2` | eu jogava futebol | ew zho-GA-va fu-tchi-BÓW | part of: I used to play soccer |  |
+| `6637bec5e6` | minha avó cozinhava muito bem | MI-nha a-VÓ ko-zi-NHA-va MŨY-tu bẽy | my grandmother used to cook really well |  |
+| `e4b36daaa6` | cozinhava muito bem | ko-zi-NHA-va MŨY-tu bẽy | part of: my grandmother used to cook really well |  |
+| `8786e742e2` | avó |  | example in the note for: my grandmother used to cook really well |  |
+| `eaaed76be9` | avô |  | example in the note for: my grandmother used to cook really well |  |
+| `18cc86146b` | não tinha internet | nãw TCHI-nha ĩ-ter-NÉ-tchi | there was no internet |  |
+| `20baf40b29` | tinha internet | TCHI-nha ĩ-ter-NÉ-tchi | part of: there was no internet |  |
+| `4526c2f554` | a gente ia pra praia todo verão | a ZHẼ-tchi I-a pra PRAY-a TO-du ve-RÃW | we used to go to the beach every summer |  |
+| `463b4ff463` | todo verão | TO-du ve-RÃW | part of: we used to go to the beach every summer |  |
+| `6d7d18ec4b` | como você era quando criança? | KO-mu vo-SE É-ra KWÃ-du kri-Ã-sa? | what were you like as a child? |  |
+| `6872d6137a` | quando criança? | KWÃ-du kri-Ã-sa? | part of: what were you like as a child? |  |
+| `184396a6c7` | eu era muito tímido | ew É-ra MŨY-tu TCHI-mi-du | I was very shy |  |
+| `a2434a0d20` | muito tímido | MŨY-tu TCHI-mi-du | part of: I was very shy |  |
+| `d514bd2451` | eu gostava de cavalos | ew gos-TA-va dji ka-VA-lus | I used to like horses |  |
+| `6e56b6d98c` | de cavalos | dji ka-VA-lus | part of: I used to like horses |  |
+| `7b828c5593` | eu gosto de você |  | example in the note for: I used to like horses |  |
+| `628e5b7d30` | não é mais assim | nãw é mays a-SĨ | it's not like that anymore |  |
+| `a235131c80` | mais assim | mays a-SĨ | part of: it's not like that anymore |  |
+| `78b854ba23` | eu não fumo mais |  | example in the note for: it's not like that anymore |  |
+| `cb402fcb60` | eu me lembro de tudo | ew mi LẼ-bru dji TU-du | I remember everything |  |
+| `a6b61d4706` | lembro de tudo | LẼ-bru dji TU-du | part of: I remember everything |  |
+| `c7fb92bd66` | tudo mudou | TU-du mu-DOW | everything has changed |  |
+| `4c7a5d2535` | olha, essa foto é de quando eu era criança. | Ó-lya, É-sa FÓ-tu é dji KWÃ-du ew É-ra kri-Ã-sa. | conversation: Look, this photo is from when I was a child. |  |
+| `4d90577baa` | que linda! onde vocês moravam? | ki LĨ-da! Õ-dji vo-SEYS mo-RA-vãw? | conversation: How beautiful! Where did you live? |  |
+| `ddf309c67d` | a gente morava no interior, com meus avós. não tinha internet nem telefone. | a ZHẼ-tchi mo-RA-va nu ĩ-te-ri-OR, kõ mews a-VÓS. nãw TCHI-nha ĩ-ter-NÉ-tchi nẽy te-le-FO-ni. | conversation: We lived in the countryside, with my grandparents. There was no internet and no telephone. |  |
+| `3f037c5f63` | e o que vocês faziam? | i u ki vo-SEYS fa-ZI-ãw? | conversation: And what did you do? |  |
+| `1abc470d99` | a gente brincava lá fora o dia todo. a gente ia pro rio, e minha avó cozinhava muito bem. | a ZHẼ-tchi brĩ-KA-va la FÓ-ra u DJI-a TO-du. a ZHẼ-tchi I-a pru HI-u, i MI-nha a-VÓ ko-zi-NHA-va MŨY-tu bẽy. | conversation: We played outside all day. We used to go to the river, and my grandmother cooked really well. |  |
+| `921e03ac0c` | e você? como você era quando criança? | i vo-SE? KO-mu vo-SE É-ra KWÃ-du kri-Ã-sa? | conversation: And you? What were you like as a child? |  |
+| `cbb2480db8` | eu era muito tímido, mas gostava de cavalos. | ew É-ra MŨY-tu TCHI-mi-du, mas gos-TA-va dji ka-VA-lus. | conversation: I was very shy, but I liked horses. |  |
+| `278f9bec4a` | e ainda gosta? | i a-Ĩ-da GÓS-ta? | conversation: And do you still like them? |  |
+| `18c45e53e9` | gosto, mas agora eu moro na cidade. não é mais assim. | GÓS-tu, mas a-GÓ-ra ew MÓ-ru na si-DA-dji. nãw é mays a-SĨ. | conversation: I do, but now I live in the city. It's not like that anymore. |  |
+| `46dee3c8e3` | é verdade. tudo mudou. | é ver-DA-dji. TU-du mu-DOW. | conversation: It's true. Everything has changed. |  |
+| `0d58cf4449` | mas a senhora se lembra de tudo. | mas a se-NHO-ra si LẼ-bra dji TU-du. | conversation: But you remember everything. |  |
+| `52be539801` | de tudo, graças a Deus. vem, vou te mostrar mais fotos. e tem pão de queijo! | dji TU-du, GRA-sas a dews. vẽy, vow tchi mos-TRAR mays FÓ-tus. i tẽy pãw dji KEY-zhu! | conversation: Everything, thank God. Come, I'll show you more photos. And there's cheese bread! |  |
+
+## Unit 40 · What was going on
+
+| File name | Portuguese | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `6a577664f6` | eu estava cozinhando quando você ligou | ew is-TA-va ko-zi-NHÃ-du KWÃ-du vo-SE li-GOW | I was cooking when you called |  |
+| `d571d29657` | quando você ligou | KWÃ-du vo-SE li-GOW | part of: I was cooking when you called |  |
+| `04c9acee27` | eu ia te ligar | ew I-a tchi li-GAR | I was going to call you |  |
+| `ec41283dc9` | te ligar | tchi li-GAR | part of: I was going to call you |  |
+| `29aa4320ec` | eu vou te ligar |  | example in the note for: I was going to call you |  |
+| `ac479dba79` | enquanto eu dormia | ẽ-KWÃ-tu ew dor-MI-a | while I was sleeping |  |
+| `45414e9c7f` | eu dormia | ew dor-MI-a | part of: while I was sleeping |  |
+| `95552c730b` | eu esqueci | ew is-ke-SI | I forgot |  |
+| `dcd5c220f2` | deixei meu celular cair | dey-SHEY mew se-lu-LAR ka-IR | I dropped my phone |  |
+| `cb39a121fa` | celular cair | se-lu-LAR ka-IR | part of: I dropped my phone |  |
+| `5940e70350` | eu não sabia | ew nãw sa-BI-a | I didn't know |  |
+| `d1a4a3a4e9` | não sabia | nãw sa-BI-a | part of: I didn't know |  |
+| `acbc783ed1` | o que você estava fazendo? | u ki vo-SE is-TA-va fa-ZẼ-du? | what were you doing? |  |
+| `23ec9ca076` | estava fazendo? | is-TA-va fa-ZẼ-du? | part of: what were you doing? |  |
+| `1839976b9c` | percebi tarde demais | per-se-BI TAR-dji dji-MAYS | I realized too late |  |
+| `3796ef08b2` | tarde demais | TAR-dji dji-MAYS | part of: I realized too late |  |
+| `4eb953f9f7` | tinha muita gente | TCHI-nha MŨY-ta ZHẼ-tchi | there were a lot of people |  |
+| `2a8cd4fb32` | muita gente | MŨY-ta ZHẼ-tchi | part of: there were a lot of people |  |
+| `99d8b39ac3` | ninguém me avisou | nĩ-GẼY mi a-vi-ZOW | nobody told me |  |
+| `1bfe217ac0` | me avisou | mi a-vi-ZOW | part of: nobody told me |  |
+| `a6b16fee18` | quando eu saí, não estava mais chovendo | KWÃ-du ew sa-I, nãw is-TA-va mays sho-VẼ-du | when I went out, it wasn't raining anymore |  |
+| `303b83aeae` | mais chovendo | mays sho-VẼ-du | part of: when I went out, it wasn't raining anymore |  |
+| `56573f7af5` | foi por isso que eu me atrasei | foy pur I-su ki ew mi a-tra-ZEY | that's why I was late |  |
+| `8beef36434` | eu me atrasei | ew mi a-tra-ZEY | part of: that's why I was late |  |
+| `7f17eff1c6` | até que enfim! o que você estava fazendo? | a-TÉ ki ẽ-FĨ! u ki vo-SE is-TA-va fa-ZẼ-du? | conversation: Finally! What were you doing? |  |
+| `4b2b844170` | desculpa, eu ia te ligar, mas deixei meu celular cair. | djis-KUW-pa, ew I-a tchi li-GAR, mas dey-SHEY mew se-lu-LAR ka-IR. | conversation: Sorry, I was going to call you, but I dropped my phone. |  |
+| `a71276f747` | sério? onde? | SÉ-ryu? Õ-dji? | conversation: Really? Where? |  |
+| `3d6552b43f` | no metrô. tinha muita gente, e eu não percebi. | nu me-TRO. TCHI-nha MŨY-ta ZHẼ-tchi, i ew nãw per-se-BI. | conversation: In the metro. There were a lot of people, and I didn't notice. |  |
+| `a1b5e054be` | nossa! e você achou? | NÓ-sa! i vo-SE a-SHOW? | conversation: Oh no! And did you find it? |  |
+| `00be4a9924` | achei. uma senhora viu enquanto eu saía. | a-SHEY. U-ma se-NHO-ra viw ẽ-KWÃ-tu ew sa-I-a. | conversation: I did. A lady saw it while I was leaving. |  |
+| `d11448d5e0` | ainda bem. ainda tem gente boa. | a-Ĩ-da bẽy. a-Ĩ-da tẽy ZHẼ-tchi BO-a. | conversation: Thank goodness. There are still good people. |  |
+| `8a1e419715` | tem, mas foi por isso que eu me atrasei. e o filme? | tẽy, mas foy pur I-su ki ew mi a-tra-ZEY. i u FIW-mi? | conversation: There are, but that's why I was late. And the movie? |  |
+| `145c51c123` | já começou, mas tudo bem. estava chovendo, e ninguém chegou na hora. | zha ko-me-SOW, mas TU-du bẽy. is-TA-va sho-VẼ-du, i nĩ-GẼY she-GOW na Ó-ra. | conversation: It already started, but that's fine. It was raining, and nobody arrived on time. |  |
+| `39f8c1943e` | quando eu saí de casa, não estava mais chovendo. | KWÃ-du ew sa-I dji KA-za, nãw is-TA-va mays sho-VẼ-du. | conversation: When I left the house, it wasn't raining anymore. |  |
+| `792a26aa2e` | vem, vamos. eu compro a pipoca. | vẽy, VA-mus. ew KÕ-pru a pi-PÓ-ka. | conversation: Come on, let's go. I'll buy the popcorn. |  |
+
+## Unit 41 · Before that
+
+| File name | Portuguese | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `d3e11d7e18` | eu nunca tinha visto nada assim | ew NŨ-ka TCHI-nha VIS-tu NA-da a-SĨ | I had never seen anything like it |  |
+| `b4be17ba59` | nada assim | NA-da a-SĨ | part of: I had never seen anything like it |  |
+| `a7c67f72d5` | eu tinha visto |  | example in the note for: I had never seen anything like it |  |
+| `eebc867e6e` | quando eu cheguei, ele já tinha saído | KWÃ-du ew she-GEY, E-li zha TCHI-nha sa-I-du | when I arrived, he had already left |  |
+| `73ad44cae6` | já tinha saído | zha TCHI-nha sa-I-du | part of: when I arrived, he had already left |  |
+| `63e47d3f9f` | eu já tinha comido | ew zha TCHI-nha ko-MI-du | I had already eaten |  |
+| `cc72ba593a` | tinha comido | TCHI-nha ko-MI-du | part of: I had already eaten |  |
+| `25e78fb7ef` | eu tinha deixado a chave lá dentro | ew TCHI-nha dey-SHA-du a SHA-vi la DẼ-tru | I had left the key inside |  |
+| `3cbb691256` | lá dentro | la DẼ-tru | part of: I had left the key inside |  |
+| `8691923144` | eu não tinha carregado o celular | ew nãw TCHI-nha ka-he-GA-du u se-lu-LAR | I hadn't charged my phone |  |
+| `b501a59297` | carregado o celular | ka-he-GA-du u se-lu-LAR | part of: I hadn't charged my phone |  |
+| `88d4edb36a` | você tinha me prometido | vo-SE TCHI-nha mi pro-me-TCHI-du | you had promised me |  |
+| `3f35e5f68e` | me prometido | mi pro-me-TCHI-du | part of: you had promised me |  |
+| `e69a7ae8c8` | a gente tinha marcado às seis | a ZHẼ-tchi TCHI-nha mar-KA-du as seys | we had agreed on six o'clock |  |
+| `77c2c5159a` | marcado às seis | mar-KA-du as seys | part of: we had agreed on six o'clock |  |
+| `da487382a4` | estou aqui há dois anos | is-TOW a-KI a doys A-nus | I've been here for two years |  |
+| `02ede5e455` | há dois anos | a doys A-nus | part of: I've been here for two years |  |
+| `fd4d201a4b` | estou aqui |  | example in the note for: I've been here for two years |  |
+| `86f7e437fa` | a |  | example in the note for: I've been here for two years |  |
+| `ffb441f7e2` | faz tempo que eu não te vejo | fays TẼ-pu ki ew nãw tchi VE-zhu | I haven't seen you in a long time |  |
+| `d45b26f1b2` | eu não te vejo | ew nãw tchi VE-zhu | part of: I haven't seen you in a long time |  |
+| `646ac339cb` | acabei de chegar | a-ka-BEY dji she-GAR | I just arrived |  |
+| `a17109731d` | de chegar | dji she-GAR | part of: I just arrived |  |
+| `9ad16dd6f1` | acabei de |  | example in the note for: I just arrived |  |
+| `0216185a6b` | ainda não terminei | a-Ĩ-da nãw ter-mi-NEY | I haven't finished yet |  |
+| `87673dda51` | não terminei | nãw ter-mi-NEY | part of: I haven't finished yet |  |
+| `26e94892eb` | há quanto tempo você estuda português? | a KWÃ-tu TẼ-pu vo-SE is-TU-da por-tu-GEYS? | how long have you been studying Portuguese? |  |
+| `b03d599ddf` | você estuda português? | vo-SE is-TU-da por-tu-GEYS? | part of: how long have you been studying Portuguese? |  |
+| `6391125e7d` | oi! faz tempo que eu não te vejo! | oy! fays TẼ-pu ki ew nãw tchi VE-zhu! | conversation: Hi! I haven't seen you in a long time! |  |
+| `804291220f` | que surpresa! acabei de chegar em Salvador. | ki sur-PRE-za! a-ka-BEY dji she-GAR ẽy saw-va-DOR. | conversation: What a surprise! I just arrived in Salvador. |  |
+| `3673639998` | eu estou aqui há dois anos. eu não tinha te contado? | ew is-TOW a-KI a doys A-nus. ew nãw TCHI-nha tchi kõ-TA-du? | conversation: I've been here for two years. Hadn't I told you? |  |
+| `ec867e3b6a` | não, eu não sabia. da última vez, a gente tinha marcado às seis... | nãw, ew nãw sa-BI-a. da UW-tchi-ma vez, a ZHẼ-tchi TCHI-nha mar-KA-du as seys... | conversation: No, I didn't know. Last time, we had agreed on six o'clock... |  |
+| `bc10297e15` | ah, é! e quando eu cheguei, você já tinha saído. | a, é! i KWÃ-du ew she-GEY, vo-SE zha TCHI-nha sa-I-du. | conversation: Oh, yes! And when I arrived, you had already left. |  |
+| `7061035c01` | eu te esperei uma hora. você tinha me prometido! | ew tchi is-pe-REY U-ma Ó-ra. vo-SE TCHI-nha mi pro-me-TCHI-du! | conversation: I waited an hour for you. You had promised me! |  |
+| `d108a40a04` | desculpa. eu não tinha carregado o celular, e tinha deixado a chave lá dentro. | djis-KUW-pa. ew nãw TCHI-nha ka-he-GA-du u se-lu-LAR, i TCHI-nha dey-SHA-du a SHA-vi la DẼ-tru. | conversation: Sorry. I hadn't charged my phone, and I had left the key inside. |  |
+| `bbb2130846` | tudo bem. você já comeu? | TU-du bẽy. vo-SE zha ko-MEW? | conversation: It's fine. Have you eaten? |  |
+| `e1b6a00155` | ainda não. você já provou acarajé? | a-Ĩ-da nãw. vo-SE zha pro-VOW a-ka-ra-ZHÉ? | conversation: Not yet. Have you ever tried acarajé? |  |
+| `710a734d52` | não, nunca. o que é? | nãw, NŨ-ka. u ki é? | conversation: No, never. What is it? |  |
+| `0747dc3c18` | é a melhor comida da Bahia! vem, dessa vez eu pago. | é a me-LYÓR ku-MI-da da ba-I-a! vẽy, DÉ-sa vez ew PA-gu. | conversation: It's the best food in Bahia! Come, this time it's on me. |  |
+
+## Unit 42 · Wishes and hopes
+
+| File name | Portuguese | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `ee246b60d2` | eu quero que você venha | ew KÉ-ru ki vo-SE VE-nha | I want you to come |  |
+| `4dc8377938` | que você venha | ki vo-SE VE-nha | part of: I want you to come |  |
+| `ed79571ae7` | você vem |  | example in the note for: I want you to come |  |
+| `e24b5cad6f` | espero que você esteja bem | is-PÉ-ru ki vo-SE is-TE-zha bẽy | I hope you're well |  |
+| `d0274c2bb2` | você esteja bem | vo-SE is-TE-zha bẽy | part of: I hope you're well |  |
+| `d1be7bb8d1` | tomara que não chova | to-MA-ra ki nãw SHÓ-va | I hope it doesn't rain |  |
+| `12a411686f` | não chova | nãw SHÓ-va | part of: I hope it doesn't rain |  |
+| `a4454a941d` | tomara que |  | example in the note for: I hope it doesn't rain |  |
+| `8564dcdbb1` | preciso que você me ajude | pre-SI-zu ki vo-SE mi a-ZHU-dji | I need you to help me |  |
+| `7274b6b48d` | você me ajude | vo-SE mi a-ZHU-dji | part of: I need you to help me |  |
+| `cb8431d128` | quer que eu te leve? | kér ki ew tchi LÉ-vi? | do you want me to give you a ride? |  |
+| `8fd3274e1e` | eu te leve? | ew tchi LÉ-vi? | part of: do you want me to give you a ride? |  |
+| `1eb1ecfdab` | que bom que você está aqui | ki bõ ki vo-SE is-TA a-KI | I'm glad you're here |  |
+| `5854df7165` | você está aqui | vo-SE is-TA a-KI | part of: I'm glad you're here |  |
+| `b6d0bd1076` | é melhor você descansar | é me-LYÓR vo-SE djis-kã-SAR | you'd better rest |  |
+| `cbbc58598a` | você descansar | vo-SE djis-kã-SAR | part of: you'd better rest |  |
+| `0549a02e5d` | descansa bem | djis-KÃ-sa bẽy | rest well |  |
+| `bc1e35e2ae` | boa viagem | BO-a vi-A-zhẽy | have a good trip |  |
+| `ddb6ca63c6` | eu não quero que você vá embora | ew nãw KÉ-ru ki vo-SE va ẽ-BÓ-ra | I don't want you to go |  |
+| `1689150610` | você vá embora | vo-SE va ẽ-BÓ-ra | part of: I don't want you to go |  |
+| `490cb9090c` | ir embora |  | example in the note for: I don't want you to go |  |
+| `ccfc4533fc` | fala pra ele me ligar | FA-la pra E-li mi li-GAR | tell him to call me |  |
+| `8912d4cc0e` | ele me ligar | E-li mi li-GAR | part of: tell him to call me |  |
+| `b3ca652fe9` | só pra você saber | só pra vo-SE sa-BER | just so you know |  |
+| `391ce2b6e3` | você saber | vo-SE sa-BER | part of: just so you know |  |
+| `0f486aaaca` | pegou tudo? quer que eu te leve na rodoviária? | pe-GOW TU-du? kér ki ew tchi LÉ-vi na ho-do-vi-A-rya? | conversation: Do you have everything? Do you want me to take you to the bus station? |  |
+| `55fd9b757d` | quero, por favor. tomara que não tenha trânsito. | KÉ-ru, pur fa-VOR. to-MA-ra ki nãw TE-nha TRÃ-zi-tu. | conversation: Yes, please. I hope there's no traffic. |  |
+| `277efabef2` | tomara. que horas sai o ônibus? | to-MA-ra. ki Ó-ras say u Ô-ni-bus? | conversation: I hope so too. What time does the bus leave? |  |
+| `399e2161f9` | às nove. preciso que você me ajude com essa mala. | as NÓ-vi. pre-SI-zu ki vo-SE mi a-ZHU-dji kõ É-sa MA-la. | conversation: At nine. I need you to help me with this suitcase. |  |
+| `8bf108169c` | claro. eu não quero que você vá embora, viu? | KLA-ru. ew nãw KÉ-ru ki vo-SE va ẽ-BÓ-ra, viw? | conversation: Of course. I don't want you to go, you know. |  |
+| `2d39e32dba` | eu também não quero ir. quero que você venha me visitar. | ew tã-BẼY nãw KÉ-ru ir. KÉ-ru ki vo-SE VE-nha mi vi-zi-TAR. | conversation: I don't want to go either. I want you to come visit me. |  |
+| `f969c78299` | eu prometo. minha mãe fez um bolo, pra você comer no caminho. | ew pro-ME-tu. MI-nha mãy feys ũ BO-lu, pra vo-SE ko-MER nu ka-MI-nhu. | conversation: I promise. My mom made a cake, for you to eat on the way. |  |
+| `701ceb3ca2` | que amor! fala pra ela muito obrigado. | ki a-MOR! FA-la pra É-la MŨY-tu o-bri-GA-du. | conversation: How sweet! Tell her thank you very much. |  |
+| `731809e601` | me liga quando chegar, pra eu não ficar preocupado. | mi LI-ga KWÃ-du she-GAR, pra ew nãw fi-KAR pre-o-ku-PA-du. | conversation: Call me when you arrive, so I don't worry. |  |
+| `e3e88d065b` | eu ligo. que bom que a gente é amigo. | ew LI-gu. ki bõ ki a ZHẼ-tchi é a-MI-gu. | conversation: I will. I'm glad we're friends. |  |
+| `142e8b11bc` | é mesmo. boa viagem! que Deus te abençoe. | é MEZ-mu. BO-a vi-A-zhẽy! ki dews tchi a-bẽ-SO-i. | conversation: Me too. Have a good trip! God bless you. |  |
+
+## Unit 43 · Saying what you think
+
+| File name | Portuguese | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `5010429249` | na minha opinião | na MI-nha o-pi-ni-ÃW | in my opinion |  |
+| `e291ce3abf` | minha opinião | MI-nha o-pi-ni-ÃW | part of: in my opinion |  |
+| `ede89be5e5` | acho que sim | A-shu ki sĩ | I think so |  |
+| `e3da4a3815` | acho que não |  | example in the note for: I think so |  |
+| `9fe2e21a80` | não acho que seja uma boa ideia | nãw A-shu ki SE-zha U-ma BO-a i-DÉY-a | I don't think it's a good idea |  |
+| `1f0c2c8141` | uma boa ideia | U-ma BO-a i-DÉY-a | part of: I don't think it's a good idea |  |
+| `0758bf2966` | acho que é |  | example in the note for: I don't think it's a good idea |  |
+| `dba087597f` | não acho que seja |  | example in the note for: I don't think it's a good idea |  |
+| `482600c25f` | eu não concordo com você | ew nãw kõ-KÓR-du kõ vo-SE | I don't agree with you |  |
+| `7b7694ecd8` | concordo com você | kõ-KÓR-du kõ vo-SE | part of: I don't agree with you |  |
+| `7680cce1b7` | depende | de-PẼ-dji | it depends |  |
+| `49dbe31a73` | por um lado é bom, por outro é caro | pur ũ LA-du é bõ, pur OW-tru é KA-ru | on the one hand it's good, on the other it's expensive |  |
+| `ee50702cbc` | por outro é caro | pur OW-tru é KA-ru | part of: on the one hand it's good, on the other it's expensive |  |
+| `dba1f55254` | tenho certeza | TE-nhu ser-TE-za | I'm sure |  |
+| `4306e0eda2` | é verdade, mas não é tão fácil | é ver-DA-dji, mas nãw é tãw FA-siw | it's true, but it's not that easy |  |
+| `a690e807d9` | não é tão fácil | nãw é tãw FA-siw | part of: it's true, but it's not that easy |  |
+| `bce7f329c0` | duvido que ele venha | du-VI-du ki E-li VE-nha | I doubt he'll come |  |
+| `d850ecbab6` | que ele venha | ki E-li VE-nha | part of: I doubt he'll come |  |
+| `acbc5e4be8` | mesmo que seja difícil | MEZ-mu ki SE-zha dji-FI-siw | even if it's difficult |  |
+| `b7269a06c7` | seja difícil | SE-zha dji-FI-siw | part of: even if it's difficult |  |
+| `1b81dc538a` | mudei de ideia | mu-DEY dji i-DÉY-a | I changed my mind |  |
+| `2fa474646c` | de ideia | dji i-DÉY-a | part of: I changed my mind |  |
+| `751eb5da05` | vale a pena tentar | VA-li a PE-na tẽ-TAR | it's worth trying |  |
+| `836b99abd2` | a pena tentar | a PE-na tẽ-TAR | part of: it's worth trying |  |
+| `a8daa42e65` | o que você acha? é melhor morar em São Paulo ou numa cidade pequena? | u ki vo-SE A-sha? é me-LYÓR mo-RAR ẽy sãw PAW-lu ow NU-ma si-DA-dji pe-KE-na? | conversation: What do you think? Is it better to live in São Paulo or in a small town? |  |
+| `1a79fac690` | depende. na minha opinião, uma cidade pequena é mais tranquila. | de-PẼ-dji. na MI-nha o-pi-ni-ÃW, U-ma si-DA-dji pe-KE-na é mays trã-KWI-la. | conversation: It depends. In my opinion, a small town is quieter. |  |
+| `f1ef9ac236` | eu não concordo com você. numa cidade pequena não tem emprego. | ew nãw kõ-KÓR-du kõ vo-SE. NU-ma si-DA-dji pe-KE-na nãw tẽy ẽ-PRE-gu. | conversation: I don't agree with you. In a small town there are no jobs. |  |
+| `5034f9e06f` | é verdade, mas não acho que seja tão difícil. muita gente trabalha em casa. | é ver-DA-dji, mas nãw A-shu ki SE-zha tãw dji-FI-siw. MŨY-ta ZHẼ-tchi tra-BA-lya ẽy KA-za. | conversation: It's true, but I don't think it's that difficult. Many people work at home. |  |
+| `39153d835a` | por um lado, sim. por outro, a internet é ruim. | pur ũ LA-du, sĩ. pur OW-tru, a ĩ-ter-NÉ-tchi é hu-Ĩ. | conversation: On the one hand, yes. On the other, the internet is bad. |  |
+| `138b52bfe3` | tem certeza? na cidade da minha tia funciona muito bem. | tẽy ser-TE-za? na si-DA-dji da MI-nha TCHI-a fũ-SYO-na MŨY-tu bẽy. | conversation: Are you sure? In my aunt's town it works very well. |  |
+| `65afe23350` | bom, acho que você tem razão. e não é chato? | bõ, A-shu ki vo-SE tẽy ha-ZÃW. i nãw é SHA-tu? | conversation: Well, I think you're right. And isn't it boring? |  |
+| `61cb4e0628` | não. as pessoas conversam, e todo mundo se conhece. | nãw. as pe-SO-as kõ-VÉR-sãw, i TO-du MŨ-du si ko-NHÉ-si. | conversation: No. People chat, and everyone knows each other. |  |
+| `206ae96e87` | esse é o problema! todo mundo sabe de tudo! | E-si é u pro-BLE-ma! TO-du MŨ-du SA-bi dji TU-du! | conversation: That's the problem! Everyone knows everything! |  |
+| `41b24f55b0` | é verdade! mas vale a pena tentar. | é ver-DA-dji! mas VA-li a PE-na tẽ-TAR. | conversation: That's true! But it's worth trying. |  |
+| `5d1554f24a` | talvez eu mude de ideia. mas só pela comida! | taw-VEYS ew MU-dji dji i-DÉY-a. mas só PE-la ku-MI-da! | conversation: Maybe I'll change my mind. But only for the food! |  |
+
+## Unit 44 · If I could
+
+| File name | Portuguese | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `1e98c633f8` | se eu tivesse tempo, eu iria | si ew tchi-VÉ-si TẼ-pu, ew i-RI-a | if I had time, I would go |  |
+| `badcdf0243` | eu iria | ew i-RI-a | part of: if I had time, I would go |  |
+| `1d789614a4` | se eu tivesse |  | example in the note for: if I had time, I would go |  |
+| `0ddc0a7f28` | se eu fosse você | si ew FO-si vo-SE | if I were you |  |
+| `096f388b05` | eu fosse você | ew FO-si vo-SE | part of: if I were you |  |
+| `9692ad8532` | eu gostaria de viajar mais | ew gos-ta-RI-a dji vya-ZHAR mays | I'd like to travel more |  |
+| `de4e9628d0` | viajar mais | vya-ZHAR mays | part of: I'd like to travel more |  |
+| `4a349331ac` | o que você faria? | u ki vo-SE fa-RI-a? | what would you do? |  |
+| `a64aa7cf93` | você faria? | vo-SE fa-RI-a? | part of: what would you do? |  |
+| `d5f107b048` | se eu pudesse, eu moraria aqui | si ew pu-DÉ-si, ew mo-ra-RI-a a-KI | if I could, I would live here |  |
+| `3611a07794` | eu moraria aqui | ew mo-ra-RI-a a-KI | part of: if I could, I would live here |  |
+| `92996c6e24` | quem me dera poder ir | kẽy mi DÉ-ra po-DER ir | I wish I could go |  |
+| `492d8aacbf` | poder ir | po-DER ir | part of: I wish I could go |  |
+| `e8ee420d3b` | você deveria descansar | vo-SE de-ve-RI-a djis-kã-SAR | you should rest |  |
+| `784b1bdfd0` | deveria descansar | de-ve-RI-a djis-kã-SAR | part of: you should rest |  |
+| `823b7d3b1d` | a gente podia ir junto | a ZHẼ-tchi po-DJI-a ir ZHŨ-tu | we could go together |  |
+| `f72f3d5a9a` | podia ir junto | po-DJI-a ir ZHŨ-tu | part of: we could go together |  |
+| `82e7059001` | se você tivesse me contado | si vo-SE tchi-VÉ-si mi kõ-TA-du | if you had told me |  |
+| `9705cf8117` | tivesse me contado | tchi-VÉ-si mi kõ-TA-du | part of: if you had told me |  |
+| `533d07852a` | teria sido melhor | te-RI-a SI-du me-LYÓR | it would have been better |  |
+| `4b434f0dda` | sido melhor | SI-du me-LYÓR | part of: it would have been better |  |
+| `863b86cd4d` | se fizer sol, a gente vai pro parque | si fi-ZÉR sów, a ZHẼ-tchi vay pru PAR-ki | if it's sunny, we'll go to the park |  |
+| `30229bcdbc` | vai pro parque | vay pru PAR-ki | part of: if it's sunny, we'll go to the park |  |
+| `b46bada07e` | se fizer sol |  | example in the note for: if it's sunny, we'll go to the park |  |
+| `b7bf265616` | seria ótimo | se-RI-a Ó-tchi-mu | that would be great |  |
+| `ea744e1fa1` | se você tivesse um milhão de reais, o que você faria? | si vo-SE tchi-VÉ-si ũ mi-LYÃW dji he-AYS, u ki vo-SE fa-RI-a? | conversation: If you had a million reais, what would you do? |  |
+| `2fa944a1d0` | nossa! primeiro, eu viajaria pelo Brasil todo. | NÓ-sa! pri-MEY-ru, ew vya-zha-RI-a PE-lu bra-ZIW TO-du. | conversation: Wow! First, I'd travel all over Brazil. |  |
+| `54a1183afa` | e pra onde você iria? | i pra Õ-dji vo-SE i-RI-a? | conversation: And where would you go? |  |
+| `aeb2a83026` | se eu pudesse, eu moraria um ano no Ceará, perto do mar. | si ew pu-DÉ-si, ew mo-ra-RI-a ũ A-nu nu se-a-RA, PÉR-tu du mar. | conversation: If I could, I'd live in Ceará for a year, near the sea. |  |
+| `4ac50d2982` | se eu fosse você, eu compraria uma casa. | si ew FO-si vo-SE, ew kõ-pra-RI-a U-ma KA-za. | conversation: If I were you, I'd buy a house. |  |
+| `4f446443d7` | seria ótimo. e você, o que faria? | se-RI-a Ó-tchi-mu. i vo-SE, u ki fa-RI-a? | conversation: That would be great. And you, what would you do? |  |
+| `ec67f72a80` | eu compraria uma casa pra minha mãe. e ajudaria as pessoas da minha igreja. | ew kõ-pra-RI-a U-ma KA-za pra MI-nha mãy. i a-zhu-da-RI-a as pe-SO-as da MI-nha i-GRE-zha. | conversation: I'd buy a house for my mom. And I'd help the people from my church. |  |
+| `f972a9dba8` | que bonito. você deveria escrever isso. | ki bo-NI-tu. vo-SE de-ve-RI-a is-kre-VER I-su. | conversation: That's beautiful. You should write that down. |  |
+| `6d29076ce9` | e você trabalharia? | i vo-SE tra-ba-lya-RI-a? | conversation: And would you work? |  |
+| `301ad91eef` | sim, mas menos. eu gostaria de ter mais tempo. | sĩ, mas ME-nus. ew gos-ta-RI-a dji ter mays TẼ-pu. | conversation: Yes, but less. I'd like to have more time. |  |
+| `1a3849444b` | bom, a gente não tem um milhão, mas se fizer sol no sábado, a gente podia ir pra praia. | bõ, a ZHẼ-tchi nãw tẽy ũ mi-LYÃW, mas si fi-ZÉR sów nu SA-ba-du, a ZHẼ-tchi po-DJI-a ir pra PRAY-a. | conversation: Well, we don't have a million, but if it's sunny on Saturday, we could go to the beach. |  |
+| `11ec75ae50` | fechado! isso dá. | fe-SHA-du! I-su da. | conversation: Deal! That we can do. |  |
+
+## Unit 45 · Renting a place
+
+| File name | Portuguese | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `dd2706dd3f` | estou procurando um apartamento | is-TOW pro-ku-RÃ-du ũ a-par-ta-MẼ-tu | I'm looking for an apartment |  |
+| `eaf930d296` | um apartamento | ũ a-par-ta-MẼ-tu | part of: I'm looking for an apartment |  |
+| `b1b3b0b797` | quanto é o aluguel por mês? | KWÃ-tu é u a-lu-GÉW pur meys? | how much is the rent per month? |  |
+| `b9d414ee40` | por mês? | pur meys? | part of: how much is the rent per month? |  |
+| `625bd8f175` | é mobiliado? | é mo-bi-li-A-du? | is it furnished? |  |
+| `7e6f2ffba7` | o condomínio está incluído? | u kõ-do-MI-nyu is-TA ĩ-klu-I-du? | is the building fee included? |  |
+| `c44d14340c` | está incluído? | is-TA ĩ-klu-I-du? | part of: is the building fee included? |  |
+| `230b73d81f` | de quanto é o depósito? | dji KWÃ-tu é u de-PÓ-zi-tu? | how much is the deposit? |  |
+| `82860c76d6` | é o depósito? | é u de-PÓ-zi-tu? | part of: how much is the deposit? |  |
+| `81d7672924` | o caução |  | example in the note for: how much is the deposit? |  |
+| `2518f2e131` | um fiador |  | example in the note for: how much is the deposit? |  |
+| `e36fb3aff7` | quando eu posso visitar? | KWÃ-du ew PÓ-su vi-zi-TAR? | when can I see it? |  |
+| `fdad9fbd97` | posso visitar? | PÓ-su vi-zi-TAR? | part of: when can I see it? |  |
+| `847106a222` | tem dois quartos | tẽy doys KWAR-tus | it has two bedrooms |  |
+| `d10724620d` | dois quartos | doys KWAR-tus | part of: it has two bedrooms |  |
+| `0cf2ff2427` | tem muito barulho | tẽy MŨY-tu ba-RU-lyu | it's very noisy |  |
+| `62424318c1` | muito barulho | MŨY-tu ba-RU-lyu | part of: it's very noisy |  |
+| `7c3ec24c56` | aceita animais? | a-SEY-ta a-ni-MAYS? | do you allow pets? |  |
+| `d4a85c6225` | a geladeira quebrou | a zhe-la-DEY-ra ke-BROW | the fridge broke down |  |
+| `042056dd5e` | quebrou | ke-BROW | part of: the fridge broke down |  |
+| `b0a2c30ee9` | eu queria que vocês consertassem | ew ke-RI-a ki vo-SEYS kõ-ser-TA-sẽy | I'd like you to fix it |  |
+| `900e7c1161` | que vocês consertassem | ki vo-SEYS kõ-ser-TA-sẽy | part of: I'd like you to fix it |  |
+| `c8f765ae3a` | eu quero ler o contrato antes de assinar | ew KÉ-ru ler u kõ-TRA-tu Ã-tchis dji a-si-NAR | I want to read the contract before signing |  |
+| `d180e648ef` | antes de assinar | Ã-tchis dji a-si-NAR | part of: I want to read the contract before signing |  |
+| `6410a29c59` | boa tarde. estou ligando por causa do apartamento. ainda está disponível? | BO-a TAR-dji. is-TOW li-GÃ-du pur KAW-za du a-par-ta-MẼ-tu. a-Ĩ-da is-TA djis-po-NI-vew? | conversation: Good afternoon. I'm calling about the apartment. Is it still available? |  |
+| `9b89f58b0c` | está, sim. tem dois quartos e um banheiro. | is-TA, sĩ. tẽy doys KWAR-tus i ũ ba-NHEY-ru. | conversation: Yes, it is. It has two bedrooms and a bathroom. |  |
+| `9b08ff45f9` | dois mil reais. e o depósito é de um mês. | doys miw he-AYS. i u de-PÓ-zi-tu é dji ũ meys. | conversation: Two thousand reais. And the deposit is one month. |  |
+| `1e666c12c0` | está, e a água também. a luz e o gás, não. | is-TA, i a A-gwa tã-BẼY. a lus i u gays, nãw. | conversation: It is, and water too. Electricity and gas, no. |  |
+| `4336cbdfcc` | é mobiliado? e aceita animais? eu tenho um gato. | é mo-bi-li-A-du? i a-SEY-ta a-ni-MAYS? ew TE-nhu ũ GA-tu. | conversation: Is it furnished? And do you allow pets? I have a cat. |  |
+| `081572e0f2` | tem fogão e geladeira. gato pode, mas cachorro não. | tẽy fo-GÃW i zhe-la-DEY-ra. GA-tu PÓ-dji, mas ka-SHO-hu nãw. | conversation: It has a stove and a fridge. A cat is fine, but no dogs. |  |
+| `8282794d5b` | perfeito. a rua é tranquila? é difícil dormir com barulho. | per-FEY-tu. a HU-a é trã-KWI-la? é dji-FI-siw dor-MIR kõ ba-RU-lyu. | conversation: Perfect. Is the street quiet? It's hard to sleep with noise. |  |
+| `afc9686ffa` | muito tranquila. você quer visitar? | MŨY-tu trã-KWI-la. vo-SE kér vi-zi-TAR? | conversation: Very quiet. Do you want to see it? |  |
+| `18c3382339` | quero. pode ser amanhã à tarde? | KÉ-ru. PÓ-dji ser a-ma-NHÃ a TAR-dji? | conversation: I do. Can it be tomorrow afternoon? |  |
+| `5c511377d5` | claro, às cinco. eu te mando o endereço no zap. | KLA-ru, as SĨ-ku. ew tchi MÃ-du u ẽ-de-RE-su nu zap. | conversation: Of course, at five. I'll send you the address on WhatsApp. |  |
+
+## Unit 46 · Work and interviews
+
+| File name | Portuguese | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `4e33a82862` | estou procurando emprego | is-TOW pro-ku-RÃ-du ẽ-PRE-gu | I'm looking for work |  |
+| `fbf20b21b1` | procurando emprego | pro-ku-RÃ-du ẽ-PRE-gu | part of: I'm looking for work |  |
+| `ec599dac39` | trabalho |  | example in the note for: I'm looking for work |  |
+| `1e469b8fc5` | tenho uma entrevista amanhã | TE-nhu U-ma ẽ-tre-VIS-ta a-ma-NHÃ | I have an interview tomorrow |  |
+| `30e8981f2a` | entrevista amanhã | ẽ-tre-VIS-ta a-ma-NHÃ | part of: I have an interview tomorrow |  |
+| `0cd9deaa78` | tenho experiência em vendas | TE-nhu is-pe-ri-Ẽ-sya ẽy VẼ-das | I have experience in sales |  |
+| `0bbebfcc31` | em vendas | ẽy VẼ-das | part of: I have experience in sales |  |
+| `adfa40b9c1` | trabalhei três anos num banco | tra-ba-LYEY treys A-nus nũ BÃ-ku | I worked at a bank for three years |  |
+| `03ca55011f` | três anos num banco | treys A-nus nũ BÃ-ku | part of: I worked at a bank for three years |  |
+| `7894fc55cd` | eu aprendo rápido | ew a-PRẼ-du HA-pi-du | I learn fast |  |
+| `f47b4055bd` | aprendo rápido | a-PRẼ-du HA-pi-du | part of: I learn fast |  |
+| `e29853c789` | qual é o horário? | kwaw é u o-RA-ryu? | what are the working hours? |  |
+| `ed17e34636` | o horário? | u o-RA-ryu? | part of: what are the working hours? |  |
+| `1125166071` | qual é o salário? | kwaw é u sa-LA-ryu? | what's the salary? |  |
+| `6bea4b23c7` | o salário? | u sa-LA-ryu? | part of: what's the salary? |  |
+| `c6ea41de79` | eu me dou bem com as pessoas | ew mi dow bẽy kõ as pe-SO-as | I get along well with people |  |
+| `b3caa234e2` | com as pessoas | kõ as pe-SO-as | part of: I get along well with people |  |
+| `2d282cad89` | quando eu poderia começar? | KWÃ-du ew po-de-RI-a ko-me-SAR? | when could I start? |  |
+| `31e9719c95` | poderia começar? | po-de-RI-a ko-me-SAR? | part of: when could I start? |  |
+| `8615745d22` | eu pedi demissão | ew pe-DJI de-mi-SÃW | I quit my job |  |
+| `f9e8d12e54` | pedi demissão | pe-DJI de-mi-SÃW | part of: I quit my job |  |
+| `105ee67cb0` | fui demitido |  | example in the note for: I quit my job |  |
+| `3c1b0b9e4f` | a gente tem uma reunião às dez | a ZHẼ-tchi tẽy U-ma hew-ni-ÃW as déys | we have a meeting at ten |  |
+| `904d012d79` | uma reunião às dez | U-ma hew-ni-ÃW as déys | part of: we have a meeting at ten |  |
+| `da63d4a425` | sou responsável por uma equipe | sow hes-põ-SA-vew pur U-ma e-KI-pi | I'm in charge of a team |  |
+| `df93c5d950` | por uma equipe | pur U-ma e-KI-pi | part of: I'm in charge of a team |  |
+| `a6454799b6` | bom dia. pode sentar. me fala um pouco de você. | bõ DJI-a. PÓ-dji sẽ-TAR. mi FA-la ũ POW-ku dji vo-SE. | conversation: Good morning. Have a seat. Tell me a bit about yourself. |  |
+| `bb2058f6d2` | obrigado. eu trabalhei três anos num hotel, e tenho experiência em vendas. | o-bri-GA-du. ew tra-ba-LYEY treys A-nus nũ o-TÉW, i TE-nhu is-pe-ri-Ẽ-sya ẽy VẼ-das. | conversation: Thank you. I worked at a hotel for three years, and I have experience in sales. |  |
+| `a5adef8e65` | e por que você quer trabalhar com a gente? | i pur ki vo-SE kér tra-ba-LYAR kõ a ZHẼ-tchi? | conversation: And why do you want to work with us? |  |
+| `f903521c7a` | porque eu me dou bem com as pessoas, e gosto de ajudar. | pur-KE ew mi dow bẽy kõ as pe-SO-as, i GÓS-tu dji a-zhu-DAR. | conversation: Because I get along well with people, and I like to help. |  |
+| `ab395b3b7e` | muito bem. você fala inglês? | MŨY-tu bẽy. vo-SE FA-la ĩ-GLEYS? | conversation: Very good. Do you speak English? |  |
+| `092cf42263` | falo, e português. ainda cometo erros, mas aprendo rápido. | FA-lu, i por-tu-GEYS. a-Ĩ-da ko-ME-tu E-hus, mas a-PRẼ-du HA-pi-du. | conversation: I do, and Portuguese. I still make mistakes, but I learn fast. |  |
+| `659b6cfa25` | você fala muito bem. por que você pediu demissão? | vo-SE FA-la MŨY-tu bẽy. pur ki vo-SE pe-DJIW de-mi-SÃW? | conversation: You speak very well. Why did you quit your job? |  |
+| `bdd59afa77` | porque eu me mudei pra cá. qual é o horário? | pur-KE ew mi mu-DEY pra ka. kwaw é u o-RA-ryu? | conversation: Because I moved here. What are the working hours? |  |
+| `e35103a4be` | das oito às cinco, de segunda a sexta. às vezes, um sábado. | das OY-tu as SĨ-ku, dji se-GŨ-da a SES-ta. as VE-zis, ũ SA-ba-du. | conversation: From eight to five, Monday to Friday. Sometimes, a Saturday. |  |
+| `eeed201324` | está ótimo. e qual é o salário? | is-TA Ó-tchi-mu. i kwaw é u sa-LA-ryu? | conversation: That's great. And what's the salary? |  |
+| `ab4eca92e2` | três mil reais por mês, pra começar. quando você poderia começar? | treys miw he-AYS pur meys, pra ko-me-SAR. KWÃ-du vo-SE po-de-RI-a ko-me-SAR? | conversation: Three thousand reais a month, to start. When could you start? |  |
+| `3f890b1711` | semana que vem, se vocês quiserem. | se-MA-na ki vẽy, si vo-SEYS ki-ZÉ-rẽy. | conversation: Next week, if you like. |  |
+| `6b5ea91f85` | perfeito. amanhã a gente te liga. | per-FEY-tu. a-ma-NHÃ a ZHẼ-tchi tchi LI-ga. | conversation: Perfect. We'll call you tomorrow. |  |
+
+## Unit 47 · When something is wrong
+
+| File name | Portuguese | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `a0ebe322a7` | eu queria falar com o gerente | ew ke-RI-a fa-LAR kõ u zhe-RẼ-tchi | I'd like to speak to the manager |  |
+| `9026221e19` | falar com o gerente | fa-LAR kõ u zhe-RẼ-tchi | part of: I'd like to speak to the manager |  |
+| `c91833c777` | tenho uma reclamação | TE-nhu U-ma he-kla-ma-SÃW | I have a complaint |  |
+| `283dcb3446` | uma reclamação | U-ma he-kla-ma-SÃW | part of: I have a complaint |  |
+| `44954c1658` | isso não é o que eu pedi | I-su nãw é u ki ew pe-DJI | this isn't what I ordered |  |
+| `bd41f14e74` | o que eu pedi | u ki ew pe-DJI | part of: this isn't what I ordered |  |
+| `39ea5a5e7f` | vocês me cobraram a mais | vo-SEYS mi ko-BRA-rãw a mays | you charged me too much |  |
+| `d51fb93135` | me cobraram a mais | mi ko-BRA-rãw a mays | part of: you charged me too much |  |
+| `a195ab21de` | eu quero meu dinheiro de volta | ew KÉ-ru mew dji-NHEY-ru dji VÓW-ta | I want my money back |  |
+| `2e842a36ef` | dinheiro de volta | dji-NHEY-ru dji VÓW-ta | part of: I want my money back |  |
+| `64ea7e72f2` | estou esperando há uma hora | is-TOW is-pe-RÃ-du a U-ma Ó-ra | I've been waiting for an hour |  |
+| `5efcdabb40` | há uma hora | a U-ma Ó-ra | part of: I've been waiting for an hour |  |
+| `d3c2b81aa7` | teve um mal-entendido | TE-vi ũ maw-ẽ-tẽ-DJI-du | there was a misunderstanding |  |
+| `2b314476c0` | um mal-entendido | ũ maw-ẽ-tẽ-DJI-du | part of: there was a misunderstanding |  |
+| `4c2025a99f` | você pode trocar pra mim? | vo-SE PÓ-dji tro-KAR pra mĩ? | can you exchange it for me? |  |
+| `d9e32dc91c` | trocar pra mim? | tro-KAR pra mĩ? | part of: can you exchange it for me? |  |
+| `3e21155ef3` | chegou quebrado | she-GOW ke-BRA-du | it arrived broken |  |
+| `48b4d65501` | estou com a nota fiscal aqui | is-TOW kõ a NÓ-ta fis-KAW a-KI | I have the receipt here |  |
+| `15ec836547` | a nota fiscal aqui | a NÓ-ta fis-KAW a-KI | part of: I have the receipt here |  |
+| `8816d3de76` | a nota fiscal |  | example in the note for: I have the receipt here |  |
+| `ee9ddec01c` | estou com |  | example in the note for: I have the receipt here |  |
+| `e92fc2fb0e` | como a gente pode resolver isso? | KO-mu a ZHẼ-tchi PÓ-dji he-zow-VER I-su? | how can we solve it? |  |
+| `2e59eeb736` | resolver isso? | he-zow-VER I-su? | part of: how can we solve it? |  |
+| `fa1f8830ee` | obrigado pela paciência | o-bri-GA-du PE-la pa-si-Ẽ-sya | thank you for your patience |  |
+| `37df465a04` | pela paciência | PE-la pa-si-Ẽ-sya | part of: thank you for your patience |  |
+| `e2d37fd8e5` | boa tarde, posso ajudar? | BO-a TAR-dji, PÓ-su a-zhu-DAR? | conversation: Good afternoon, can I help you? |  |
+| `7c5e379837` | boa tarde. ontem eu comprei esse fone, e ele não funciona. | BO-a TAR-dji. Õ-tẽy ew kõ-PREY E-si FO-ni, i E-li nãw fũ-SYO-na. | conversation: Good afternoon. I bought these headphones yesterday, and they don't work. |  |
+| `aeb34004a7` | que estranho. você carregou? | ki is-TRÃ-nhu. vo-SE ka-he-GOW? | conversation: How strange. Did you charge them? |  |
+| `cb2b8816ce` | carreguei, a noite toda. estou com a nota fiscal aqui. | ka-he-GEY, a NOY-tchi TO-da. is-TOW kõ a NÓ-ta fis-KAW a-KI. | conversation: I did, all night. I have the receipt here. |  |
+| `8e47755bf3` | vamos ver... olha, essa não é a nota do fone. | VA-mus ver... Ó-lya, É-sa nãw é a NÓ-ta du FO-ni. | conversation: Let's see... look, this isn't the receipt for the headphones. |  |
+| `0b3032dd10` | ah, desculpa, é essa aqui. e acho que vocês me cobraram a mais. | a, djis-KUW-pa, é É-sa a-KI. i A-shu ki vo-SEYS mi ko-BRA-rãw a mays. | conversation: Oh, sorry, it's this one here. And I think you charged me too much. |  |
+| `1dc4bc4934` | você tem razão, teve um erro. desculpa. | vo-SE tẽy ha-ZÃW, TE-vi ũ E-hu. djis-KUW-pa. | conversation: You're right, there was a mistake. I'm sorry. |  |
+| `8a24587b6a` | tudo bem. como a gente pode resolver isso? | TU-du bẽy. KO-mu a ZHẼ-tchi PÓ-dji he-zow-VER I-su? | conversation: It's fine. How can we solve it? |  |
+| `c7b7691209` | eu troco o fone, ou devolvo o seu dinheiro. | ew TRÓ-ku u FO-ni, ow de-VOW-vu u sew dji-NHEY-ru. | conversation: I'll exchange the headphones, or give you your money back. |  |
+| `9dce2de750` | prefiro que você troque, por favor. | pre-FI-ru ki vo-SE TRÓ-ki, pur fa-VOR. | conversation: I'd rather you exchange them, please. |  |
+| `2ae3904c65` | claro. aqui está. obrigado pela paciência. | KLA-ru. a-KI is-TA. o-bri-GA-du PE-la pa-si-Ẽ-sya. | conversation: Of course. Here you are. Thank you for your patience. |  |
+| `f0fa7fd8c1` | eu que agradeço. tomara que esse funcione! | ew ki a-gra-DE-su. to-MA-ra ki E-si fũ-si-O-ni! | conversation: Thank you. I hope these work! |  |
+
+## Unit 48 · At the doctor's
+
+| File name | Portuguese | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `5098d8a4aa` | tenho consulta com o médico | TE-nhu kõ-SUW-ta kõ u MÉ-dji-ku | I have an appointment with the doctor |  |
+| `39e9c27d5f` | com o médico | kõ u MÉ-dji-ku | part of: I have an appointment with the doctor |  |
+| `aa98951545` | está doendo desde quando? | is-TA do-Ẽ-du DEZ-dji KWÃ-du? | how long has it been hurting? (a doctor asks) |  |
+| `774861c9a6` | desde quando? | DEZ-dji KWÃ-du? | part of: how long has it been hurting? (a doctor asks) |  |
+| `6c138f94bc` | está doendo desde ontem | is-TA do-Ẽ-du DEZ-dji Õ-tẽy | it's been hurting since yesterday |  |
+| `04c7783b27` | desde ontem | DEZ-dji Õ-tẽy | part of: it's been hurting since yesterday |  |
+| `b8e507160a` | estou com tosse e febre | is-TOW kõ TÓ-si i FÉ-bri | I have a cough and a fever |  |
+| `5bec3ae168` | tosse e febre | TÓ-si i FÉ-bri | part of: I have a cough and a fever |  |
+| `5ddaac79d2` | estou com febre |  | example in the note for: I have a cough and a fever |  |
+| `0de6c7b5ba` | estou tonto | is-TOW TÕ-tu | I'm dizzy |  |
+| `f8030bc906` | eu torci o tornozelo | ew tor-SI u tor-no-ZE-lu | I twisted my ankle |  |
+| `9ad4e88475` | o tornozelo | u tor-no-ZE-lu | part of: I twisted my ankle |  |
+| `117ab1f42f` | estou com dificuldade pra respirar | is-TOW kõ dji-fi-kuw-DA-dji pra hes-pi-RAR | I have trouble breathing |  |
+| `36d02918df` | pra respirar | pra hes-pi-RAR | part of: I have trouble breathing |  |
+| `0d2b57c9f5` | é grave? | é GRA-vi? | is it serious? |  |
+| `2516a7c671` | toma um comprimido a cada oito horas | TO-ma ũ kõ-pri-MI-du a KA-da OY-tu Ó-ras | take one pill every eight hours |  |
+| `ff937cc45a` | a cada oito horas | a KA-da OY-tu Ó-ras | part of: take one pill every eight hours |  |
+| `18a41fa226` | estou tomando antibiótico | is-TOW to-MÃ-du ã-tchi-bi-Ó-tchi-ku | I'm taking antibiotics |  |
+| `e4d47ec045` | tomando antibiótico | to-MÃ-du ã-tchi-bi-Ó-tchi-ku | part of: I'm taking antibiotics |  |
+| `3efcb2b234` | estou me sentindo muito melhor | is-TOW mi sẽ-TCHĨ-du MŨY-tu me-LYÓR | I feel much better |  |
+| `7c53053243` | muito melhor | MŨY-tu me-LYÓR | part of: I feel much better |  |
+| `0d8717decd` | tenho plano de saúde | TE-nhu PLA-nu dji sa-U-dji | I have health insurance |  |
+| `05fde00f8c` | plano de saúde | PLA-nu dji sa-U-dji | part of: I have health insurance |  |
+| `3de47d1d1c` | pode entrar. o que você tem? | PÓ-dji ẽ-TRAR. u ki vo-SE tẽy? | conversation: Come in. What's the matter? |  |
+| `5c50e67722` | estou me sentindo muito mal, doutor. estou com tosse e febre. | is-TOW mi sẽ-TCHĨ-du MŨY-tu maw, dow-TOR. is-TOW kõ TÓ-si i FÉ-bri. | conversation: I feel very bad, doctor. I have a cough and a fever. |  |
+| `af12715140` | desde segunda. e ontem eu estava tonto. | DEZ-dji se-GŨ-da. i Õ-tẽy ew is-TA-va TÕ-tu. | conversation: Since Monday. And yesterday I was dizzy. |  |
+| `1716cec822` | a garganta dói? abre a boca, por favor. | a gar-GÃ-ta dóy? A-bri a BO-ka, pur fa-VOR. | conversation: Does your throat hurt? Open your mouth, please. |  |
+| `3f56e8733e` | dói, e é difícil dormir. é grave? | dóy, i é dji-FI-siw dor-MIR. é GRA-vi? | conversation: It does, and it's hard to sleep. Is it serious? |  |
+| `e41e83b024` | não, é uma infecção. você tem alergia a algum remédio? | nãw, é U-ma ĩ-fek-SÃW. vo-SE tẽy a-ler-ZHI-a a aw-GŨ he-MÉ-dyu? | conversation: No, it's an infection. Are you allergic to any medicine? |  |
+| `1d5e72c3e7` | não, a nenhum. | nãw, a ne-NHŨ. | conversation: No, none. |  |
+| `eb465bf626` | bom. toma um comprimido a cada oito horas, por sete dias. | bõ. TO-ma ũ kõ-pri-MI-du a KA-da OY-tu Ó-ras, pur SÉ-tchi DJI-as. | conversation: Good. Take one pill every eight hours, for seven days. |  |
+| `ec07f2ff78` | eu posso ir trabalhar? | ew PÓ-su ir tra-ba-LYAR? | conversation: Can I go to work? |  |
+| `884ea4bcc7` | é melhor você descansar uns dois ou três dias. e bebe muita água. | é me-LYÓR vo-SE djis-kã-SAR ũs doys ow treys DJI-as. i BÉ-bi MŨY-ta A-gwa. | conversation: You'd better rest for two or three days. And drink a lot of water. |  |
+| `84094d94c9` | muito obrigado. quando eu preciso voltar? | MŨY-tu o-bri-GA-du. KWÃ-du ew pre-SI-zu vow-TAR? | conversation: Thank you very much. When do I need to come back? |  |
+| `6a6bd06a76` | se não melhorar em três dias, me liga. | si nãw me-lyo-RAR ẽy treys DJI-as, mi LI-ga. | conversation: If it doesn't get better in three days, call me. |  |
+
+## Unit 49 · What did they say?
+
+| File name | Portuguese | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `4a2d75952c` | ele me disse que sim | E-li mi DJI-si ki sĩ | he told me yes |  |
+| `aacc2f5d22` | disse que sim | DJI-si ki sĩ | part of: he told me yes |  |
+| `6b3552e006` | ele disse que vinha | E-li DJI-si ki VI-nha | he said he was coming |  |
+| `04b6289801` | que vinha | ki VI-nha | part of: he said he was coming |  |
+| `e6677b559e` | ela me perguntou se eu queria ir | É-la mi per-gũ-TOW si ew ke-RI-a ir | she asked me if I wanted to go |  |
+| `c1010592a3` | se eu queria ir | si ew ke-RI-a ir | part of: she asked me if I wanted to go |  |
+| `75ba6214be` | eu contei a verdade pra ele | ew kõ-TEY a ver-DA-dji pra E-li | I told him the truth |  |
+| `c7062de752` | a verdade pra ele | a ver-DA-dji pra E-li | part of: I told him the truth |  |
+| `3f734c1d5c` | me contaram que você casou | mi kõ-TA-rãw ki vo-SE ka-ZOW | I heard that you got married |  |
+| `4fd75ba014` | que você casou | ki vo-SE ka-ZOW | part of: I heard that you got married |  |
+| `6aac622b5c` | o que ele te disse? | u ki E-li tchi DJI-si? | what did he tell you? |  |
+| `8b99aa651f` | ele te disse? | E-li tchi DJI-si? | part of: what did he tell you? |  |
+| `bf73a488cd` | ele pediu pra eu esperar ele | E-li pe-DJIW pra ew is-pe-RAR E-li | he asked me to wait for him |  |
+| `2020544855` | eu esperar ele | ew is-pe-RAR E-li | part of: he asked me to wait for him |  |
+| `499b7081af` | pedir |  | example in the note for: he asked me to wait for him |  |
+| `1f5ddfed50` | perguntar |  | example in the note for: he asked me to wait for him |  |
+| `9a622792f7` | segundo ela | se-GŨ-du É-la | according to her |  |
+| `ff498ecf77` | não conta pra ninguém | nãw KÕ-ta pra nĩ-GẼY | don't tell anyone |  |
+| `7d5376ecfa` | pra ninguém | pra nĩ-GẼY | part of: don't tell anyone |  |
+| `c560fbde40` | eu prometo | ew pro-ME-tu | I promise |  |
+| `e974e77d31` | é segredo | é se-GRE-du | it's a secret |  |
+| `2e36ebe021` | me avisa | mi a-VI-za | let me know |  |
+| `e16e069d3e` | já soube? o Carlos me contou que vai casar. | zha SOW-bi? u KAR-lus mi kõ-TOW ki vay ka-ZAR. | conversation: Have you heard? Carlos told me he's getting married. |  |
+| `f33dd0ccd3` | sério? quando ele te disse isso? | SÉ-ryu? KWÃ-du E-li tchi DJI-si I-su? | conversation: Really? When did he tell you that? |  |
+| `b9a3acf68c` | ontem. ele pediu pra eu não contar pra ninguém. | Õ-tẽy. E-li pe-DJIW pra ew nãw kõ-TAR pra nĩ-GẼY. | conversation: Yesterday. He asked me not to tell anyone. |  |
+| `2f5e64752e` | mas você está me contando! | mas vo-SE is-TA mi kõ-TÃ-du! | conversation: But you're telling me! |  |
+| `d1b4685944` | bom, você é diferente. mas é segredo. não conta pra Lúcia. | bõ, vo-SE é dji-fe-RẼ-tchi. mas é se-GRE-du. nãw KÕ-ta pra LU-sya. | conversation: Well, you're different. But it's a secret. Don't tell Lúcia. |  |
+| `51ac9bfa83` | eu prometo. e o que a mãe dele disse? | ew pro-ME-tu. i u ki a mãy DE-li DJI-si? | conversation: I promise. And what did his mom say? |  |
+| `6605e8a8c9` | ela disse que estava muito feliz, mas que queria conhecer a noiva. | É-la DJI-si ki is-TA-va MŨY-tu fe-LIS, mas ki ke-RI-a ko-nhe-SER a NOY-va. | conversation: She said she was very happy, but that she wanted to meet the bride. |  |
+| `a0a91b1c4f` | ela não conhece? | É-la nãw ko-NHÉ-si? | conversation: She hasn't met her? |  |
+| `90a5a5932b` | não. segundo o Carlos, a mãe dele está sempre ocupada. | nãw. se-GŨ-du u KAR-lus, a mãy DE-li is-TA SẼ-pri o-ku-PA-da. | conversation: No. According to Carlos, his mom is always busy. |  |
+| `0e1413344d` | e quando é o casamento? | i KWÃ-du é u ka-za-MẼ-tu? | conversation: And when is the wedding? |  |
+| `3e5e304d62` | em maio. ele vai convidar nós dois. | ẽy MAY-u. E-li vay kõ-vi-DAR nós doys. | conversation: In May. He's going to invite us both. |  |
+| `c1935a7c4e` | que legal! se souber de mais alguma coisa, me avisa. | ki le-GAW! si sow-BÉR dji mays aw-GU-ma KOY-za, mi a-VI-za. | conversation: How nice! If you hear anything more, let me know. |  |
+
+## Unit 50 · Sharing your faith
+
+| File name | Portuguese | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `d0b7fe8546` | Jesus mudou a minha vida | zhe-ZUS mu-DOW a MI-nha VI-da | Jesus changed my life |  |
+| `64e8826147` | a minha vida | a MI-nha VI-da | part of: Jesus changed my life |  |
+| `28b59a2e7f` | antes eu me sentia sozinho | Ã-tchis ew mi sẽ-TCHI-a só-ZI-nhu | I used to feel alone |  |
+| `4a528fec7c` | me sentia sozinho | mi sẽ-TCHI-a só-ZI-nhu | part of: I used to feel alone |  |
+| `043e5728db` | eu confio em Deus | ew kõ-FI-u ẽy dews | I trust in God |  |
+| `eda1763a20` | em Deus | ẽy dews | part of: I trust in God |  |
+| `7e06915cfb` | como eu posso orar por você? | KO-mu ew PÓ-su o-RAR pur vo-SE? | how can I pray for you? |  |
+| `7e5f760886` | estou orando pela sua família | is-TOW o-RÃ-du PE-la SU-a fa-MI-lya | I'm praying for your family |  |
+| `d0def3a49a` | pela sua família | PE-la SU-a fa-MI-lya | part of: I'm praying for your family |  |
+| `326e89751d` | que Deus te dê paz | ki dews tchi de pays | may God give you peace |  |
+| `8b5c13905b` | te dê paz | tchi de pays | part of: may God give you peace |  |
+| `91c4d05199` | que Deus te abençoe |  | example in the note for: may God give you peace |  |
+| `6e135f4ecf` | Deus nunca me abandonou | dews NŨ-ka mi a-bã-do-NOW | God has never left me |  |
+| `b24abeeef4` | nunca me abandonou | NŨ-ka mi a-bã-do-NOW | part of: God has never left me |  |
+| `d0f43917ba` | quer ir na igreja comigo? | kér ir na i-GRE-zha ko-MI-gu? | do you want to come to church with me? |  |
+| `8b14e281ae` | na igreja comigo? | na i-GRE-zha ko-MI-gu? | part of: do you want to come to church with me? |  |
+| `24a09aaeb0` | esse versículo me ajuda muito | E-si ver-SI-ku-lu mi a-ZHU-da MŨY-tu | this verse helps me a lot |  |
+| `9811583313` | me ajuda muito | mi a-ZHU-da MŨY-tu | part of: this verse helps me a lot |  |
+| `ab57d7d9d6` | Senhor, nós te agradecemos | se-NHOR, nós tchi a-gra-de-SE-mus | Lord, we thank you |  |
+| `2ce316aee7` | te agradecemos | tchi a-gra-de-SE-mus | part of: Lord, we thank you |  |
+| `dcf7f63e04` | perdoa a gente | per-DO-a a ZHẼ-tchi | forgive us |  |
+| `4482fa02f4` | perdoa as nossas ofensas |  | example in the note for: forgive us |  |
+| `7e424e29e4` | em nome de Jesus | ẽy NO-mi dji zhe-ZUS | in the name of Jesus |  |
+| `64a8b4ab18` | nome de Jesus | NO-mi dji zhe-ZUS | part of: in the name of Jesus |  |
+| `57ba6de534` | oi, acho que a gente não se conhece. é a sua primeira vez aqui? | oy, A-shu ki a ZHẼ-tchi nãw si ko-NHÉ-si. é a SU-a pri-MEY-ra vez a-KI? | conversation: Hi, I don't think we've met. Is it your first time here? |  |
+| `285475fb8a` | é, uma amiga me convidou. eu gostei muito da música. | é, U-ma a-MI-ga mi kõ-vi-DOW. ew gos-TEY MŨY-tu da MU-zi-ka. | conversation: Yes, a friend invited me. I really liked the music. |  |
+| `c00ba143ff` | que bom que você está aqui. eu cheguei há cinco anos. | ki bõ ki vo-SE is-TA a-KI. ew she-GEY a SĨ-ku A-nus. | conversation: I'm glad you're here. I came five years ago. |  |
+| `8e6ff5a303` | e por que você veio? | i pur ki vo-SE VEY-u? | conversation: And why did you come? |  |
+| `71f6e6d1dc` | antes eu me sentia muito sozinho. um amigo orou por mim, e Jesus mudou a minha vida. | Ã-tchis ew mi sẽ-TCHI-a MŨY-tu só-ZI-nhu. ũ a-MI-gu o-ROW pur mĩ, i zhe-ZUS mu-DOW a MI-nha VI-da. | conversation: I used to feel very alone. A friend prayed for me, and Jesus changed my life. |  |
+| `d577041ffe` | que bonito. eu também acredito em Deus, mas às vezes é difícil. | ki bo-NI-tu. ew tã-BẼY a-kre-DJI-tu ẽy dews, mas as VE-zis é dji-FI-siw. | conversation: That's beautiful. I believe in God too, but sometimes it's hard. |  |
+| `d3a48a9075` | é. mas Deus nunca me abandonou. eu posso orar por você? | é. mas dews NŨ-ka mi a-bã-do-NOW. ew PÓ-su o-RAR pur vo-SE? | conversation: Yes. But God has never left me. May I pray for you? |  |
+| `50eee473d1` | pode, obrigado. meu pai está doente. | PÓ-dji, o-bri-GA-du. mew pay is-TA do-Ẽ-tchi. | conversation: Yes, thank you. My dad is sick. |  |
+| `5770accf25` | Senhor, nós te pedimos por esse pai. dá saúde pra ele, e dá paz pra família dele. em nome de Jesus, amém. | se-NHOR, nós tchi pe-DJI-mus pur E-si pay. da sa-U-dji pra E-li, i da pays pra fa-MI-lya DE-li. ẽy NO-mi dji zhe-ZUS, a-MẼY. | conversation: Lord, we pray for this father. Give him health, and give his family peace. In the name of Jesus, amen. |  |
+| `43fd71d8ae` | amém. muito obrigado, de verdade. | a-MẼY. MŨY-tu o-bri-GA-du, dji ver-DA-dji. | conversation: Amen. Thank you very much, really. |  |
+| `594f8c15d6` | de nada. quer vir comer com a gente? | dji NA-da. kér vir ko-MER kõ a ZHẼ-tchi? | conversation: You're welcome. Do you want to come eat with us? |  |
+| `472ab8b7b0` | quero, com prazer. | KÉ-ru, kõ pra-ZER. | conversation: Yes, with pleasure. |  |
+
 ## The alphabet
 
 | File name | Portuguese | Pronunciation | Meaning | Recorded |
@@ -903,9 +1401,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `4e55c9bfde` | você | vo-SE | name of ê (vowel) |  |
 | `4967e07bc3` | dia | DJI-a | name of i (vowel) |  |
 | `d9012ca099` | aqui | a-KI | example for i: here |  |
-| `8786e742e2` | avó | a-VÓ | name of ó (vowel) |  |
 | `05f75ab42f` | nossa | NÓ-sa | example for ó: wow |  |
-| `eaaed76be9` | avô | a-VO | name of ô (vowel) |  |
 | `5d9a02c3a8` | ônibus | Ô-ni-bus | example for ô: bus |  |
 | `c087616838` | tudo | TU-du | name of u (vowel) |  |
 | `034af40878` | suco | SU-ku | example for u: juice |  |
@@ -932,7 +1428,6 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `3959fc6166` | carro | KA-hu | name of rr (letter) |  |
 | `d14a8f4af8` | Rio | HI-u | example for rr: Rio |  |
 | `732849d5bc` | caro | KA-ru | name of r (letter) |  |
-| `ec599dac39` | trabalho | tra-BA-lyu | name of lh (letter) |  |
 | `b85520b6e5` | filho | FI-lyu | example for lh: son |  |
 | `ab24c5bf04` | banheiro | ba-NHEY-ru | name of nh (letter) |  |
 | `3e6058acbe` | minha | MI-nha | example for nh: my |  |
@@ -970,3 +1465,16 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `f693e4f038` | um homem disse: "essa é a sua carteira?" | ũ O-mẽy DJI-si: "É-sa é a SU-a kar-TEY-ra?" | The lost wallet: A man said: “Is this your wallet?” |  |
 | `ec69861327` | "sim! obrigada!", disse a Júlia. | "sĩ! o-bri-GA-da!", DJI-si a ZHU-lya. | The lost wallet: “Yes! Thank you!” said Júlia. |  |
 | `5c1835147d` | no final ela estava feliz. "graças a Deus!" | nu fi-NAW É-la is-TA-va fe-LIS. "GRA-sas a dews!" | The lost wallet: In the end she was happy. “Thank God!” |  |
+| `801c9cd0a8` | aluga-se apartamento no centro, perto do metrô. | a-LU-ga-si a-par-ta-MẼ-tu nu SẼ-tru, PÉR-tu du me-TRO. | Apartment for rent: Apartment for rent in the center, near the metro. |  |
+| `296a89672f` | dois quartos, um banheiro, cozinha com fogão e geladeira. | doys KWAR-tus, ũ ba-NHEY-ru, ko-ZI-nha kõ fo-GÃW i zhe-la-DEY-ra. | Apartment for rent: Two bedrooms, one bathroom, kitchen with stove and fridge. |  |
+| `56f7c759ed` | aluguel: dois mil reais por mês, mais um mês de depósito. | a-lu-GÉW: doys miw he-AYS pur meys, mays ũ meys dji de-PÓ-zi-tu. | Apartment for rent: Rent: two thousand reais a month, plus one month's deposit. |  |
+| `f1daa09e7f` | a água está incluída. a luz e a internet não estão incluídas. | a A-gwa is-TA ĩ-klu-I-da. a lus i a ĩ-ter-NÉ-tchi nãw is-TÃW ĩ-klu-I-das. | Apartment for rent: Water is included. Electricity and internet are not included. |  |
+| `ac4e5b6f83` | não aceita animais. | nãw a-SEY-ta a-ni-MAYS. | Apartment for rent: No pets. |  |
+| `99715e2ca1` | pra visitar, ligue depois das seis da tarde. | pra vi-zi-TAR, LI-gi de-POYS das seys da TAR-dji. | Apartment for rent: To visit, call after six in the evening. |  |
+| `9d20acc881` | o Mateus estava no ônibus quando viu uma carteira no chão. | u ma-TEWS is-TA-va nu Ô-ni-bus KWÃ-du viw U-ma kar-TEY-ra nu shãw. | The wallet: Mateus was on the bus when he saw a wallet on the floor. |  |
+| `caed0b2282` | dentro tinha muito dinheiro, e a foto de uma família. | DẼ-tru TCHI-nha MŨY-tu dji-NHEY-ru, i a FÓ-tu dji U-ma fa-MI-lya. | The wallet: Inside there was a lot of money, and a photo of a family. |  |
+| `cf791ec0a0` | um amigo disse pra ele: se eu fosse você, eu não diria nada. | ũ a-MI-gu DJI-si pra E-li: si ew FO-si vo-SE, ew nãw dji-RI-a NA-da. | The wallet: A friend told him: if I were you, I wouldn't say anything. |  |
+| `0f22a9a8f7` | mas o Mateus procurou o endereço, e foi na casa naquela mesma noite. | mas u ma-TEWS pro-ku-ROW u ẽ-de-RE-su, i foy na KA-za na-KÉ-la MEZ-ma NOY-tchi. | The wallet: But Mateus looked for the address, and went to the house that same night. |  |
+| `a67e6177c4` | uma senhora abriu a porta. quando ela viu a carteira, começou a chorar. | U-ma se-NHO-ra a-BRIW a PÓR-ta. KWÃ-du É-la viw a kar-TEY-ra, ko-me-SOW a sho-RAR. | The wallet: A lady opened the door. When she saw the wallet, she started to cry. |  |
+| `dd61c2a79f` | era o dinheiro pra operação do filho dela. | É-ra u dji-NHEY-ru pra o-pe-ra-SÃW du FI-lyu DÉ-la. | The wallet: It was the money for her son's operation. |  |
+| `18e8a66e77` | ela perguntou como podia agradecer. ele disse: com um café. | É-la per-gũ-TOW KO-mu po-DJI-a a-gra-de-SER. E-li DJI-si: kõ ũ ka-FÉ. | The wallet: She asked how she could thank him. He said: with a coffee. |  |

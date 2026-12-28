@@ -45,6 +45,15 @@ These are the phrases the author is least sure of:
 | `discount` | *dá um desconto?*: natural at a market? |
 | `god-be-with-you` | *fica com Deus* or *fique com Deus*? |
 | `sunscreen` | *não esquece o protetor solar* or *não esqueça*? |
+| All of B1 | Units 39 to 50, their conversations and the five longer texts: written by the author, not read by a native speaker yet. |
+| `went-to-sea`, `church-with-me` | *ia pra praia*, *ir na igreja*: the course writes *pra* and *na* as people speak. Fine? |
+| `wish-could` | *quem me dera poder ir*: do people still say it, or *queria tanto poder ir*? |
+| `could-go-together` | *a gente podia ir junto*: or *juntos*? |
+| `utilities` | *o condomínio está incluído?*: the right question to ask? |
+| `deposit` | *de quanto é o depósito?*: or *o caução*, *a caução*? |
+| `pets` | *aceita animais?*: or *aceita pet?* |
+| `asked-wait` | *ele pediu pra eu esperar ele*: natural when speaking? |
+| `forgive-us` | *perdoa a gente* in a prayer: or *nos perdoa*? |
 | Pronunciation | The guide uses *tch* and *dj* for *ti* and *di*, as in Rio and São Paulo. Is that the best default? |
 
 ## Recording
